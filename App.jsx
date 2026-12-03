@@ -96,12 +96,20 @@ export default function Portfolio() {
       pmWhy: "Getting buy-in early prevents the #1 cause of project failure: misaligned expectations."
     },
     {
+      title: "Pick the Right Tools",
+      subtitle: "Tool Strategy",
+      description: "Use what you already own before buying more. Match each tool to the work.",
+      executive: "Less spend, fewer tools to secure, and faster adoption, because people work inside apps they already know.",
+      technical: "Inventory existing licenses and built-in AI features, map them to real use cases, and pilot with pay-as-you-go limits and spend alerts before committing.",
+      pmWhy: "Most companies already pay for more AI than they use. The fastest win is usually turning on what you have."
+    },
+    {
       title: "Keep It Honest",
-      subtitle: "Risk & Responsibility",
-      description: "Identify risks early. Build AI that's ethical, not just effective.",
-      executive: "Your AI won't blow up in the press or get you sued. Enterprise-level safety protects your data and reputation.",
-      technical: "Governance frameworks, bias testing, data privacy controls, and audit trails from day one.",
-      pmWhy: "Trust is the most common reason AI stalls. Building safety in from the start is cheaper than fixing it after launch."
+      subtitle: "Governance & Security",
+      description: "Guardrails first, so nothing has to be rebuilt to pass review.",
+      executive: "Your AI won't end up in the press or leak your data, and teams aren't stuck waiting months for approval.",
+      technical: "AI use policy, risk register, vendor AI reviews, tiered review so routine builds document as they go, and a written reason for every denial so tools can be re-reviewed later.",
+      pmWhy: "Governance fails by being slow more often than by being weak. When the safe path is the fast path, people stop going around it."
     },
     {
       title: "Clean the Mess",
@@ -112,28 +120,20 @@ export default function Portfolio() {
       pmWhy: "Most AI failures trace back to data issues. Unglamorous but essential."
     },
     {
-      title: "Build the Thing",
-      subtitle: "Development",
-      description: "Models, agents, systems that solve your actual problem.",
-      executive: "Working products in days, not months. Validate ideas before committing big budgets.",
-      technical: "Dual-LLM architecture: one model for fact extraction, one for conversation. RAG over fine-tuning for flexibility.",
-      pmWhy: "RAG over fine-tuning: faster to iterate, cheaper to maintain, easier to update."
+      title: "Build It Together",
+      subtitle: "Adoption & Enablement",
+      description: "Training on real work, one-on-one support, and the people who do the work building their own solutions.",
+      executive: "Adoption that sticks, because people build tools that solve their own problems instead of waiting on a central team.",
+      technical: "Hands-on training around real tasks, a prompting guide, office hours, a builder path from first prompt to production agent, and hackathons for quick wins.",
+      pmWhy: "The experts know their work better than any AI team. Give them safe tools and real skills, and adoption grows on its own."
     },
     {
-      title: "Prove It Works",
-      subtitle: "Evaluation & Metrics",
-      description: "Dashboards that show real impact, not vanity metrics.",
-      executive: "Clear ROI data that justifies AI investment. Know what's working before wasting resources.",
-      technical: "Precision/recall metrics, A/B testing, user feedback loops, business KPI dashboards.",
-      pmWhy: "Business outcomes over technical metrics. Execs need ROI, not accuracy scores."
-    },
-    {
-      title: "Ship It, Spread It",
-      subtitle: "Launch, Adoption & Operations",
-      description: "Launch with training so people actually use it. Keep it running as you grow.",
-      executive: "Tools people adopt, that launch on time and stay stable. No surprise maintenance costs.",
-      technical: "Monitoring, error handling, scaling infrastructure, rollback procedures from day one.",
-      pmWhy: "Launch is just the beginning. Sustainable products need sustainable operations."
+      title: "Prove It, Scale It",
+      subtitle: "Metrics & Operations",
+      description: "Show real impact, then turn quick wins into shared tools the whole team uses.",
+      executive: "Clear ROI that justifies the next investment, and fewer one-off tools to maintain.",
+      technical: "Usage and time-saved tracking, business KPI dashboards, monitoring and rollback, then consolidating individual agents into shared department tools.",
+      pmWhy: "Quick wins earn trust. Consolidating them is what turns scattered experiments into a real program."
     }
   ];
 
@@ -571,9 +571,9 @@ export default function Portfolio() {
         <div className="max-w-6xl mx-auto">
           <AnimatedSection>
             <p className="text-sm uppercase tracking-widest mb-4" style={{ color: colors.teal }}>My Approach</p>
-            <h2 className="font-serif text-4xl lg:text-5xl mb-4" style={{ color: colors.charcoal }}>How I Build AI Products</h2>
+            <h2 className="font-serif text-4xl lg:text-5xl mb-4" style={{ color: colors.charcoal }}>How I Bring AI Into a Company</h2>
             <p className="text-lg mb-12" style={{ color: colors.charcoalLight }}>
-              Trained by Polly Allen, Principal PM on Amazon Alexa. Click any module for details.
+              The six steps I use every time. Click any one for the executive view, the hands-on details, and the reasoning.
             </p>
           </AnimatedSection>
 
@@ -657,9 +657,9 @@ export default function Portfolio() {
 
             <AnimatedSection delay={300}>
               <div className="border-l-2 pl-8" style={{ borderColor: colors.teal }}>
-                <h3 className="font-serif text-2xl mb-2" style={{ color: colors.charcoal }}>Roadmaps Are First Drafts</h3>
+                <h3 className="font-serif text-2xl mb-2" style={{ color: colors.charcoal }}>The Experts Should Build</h3>
                 <p className="text-lg" style={{ color: colors.charcoalLight }}>
-                  Products that ship and improve beat perfect products that never launch.
+                  The people who do the work know it best. My job is safe tools, real training, and getting out of the way.
                 </p>
               </div>
             </AnimatedSection>
