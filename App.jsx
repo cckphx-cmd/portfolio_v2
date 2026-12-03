@@ -211,6 +211,7 @@ export default function Portfolio() {
               <button onClick={() => scrollToSection('approach')} className="text-sm transition hover:opacity-70" style={{ color: colors.charcoalLight }}>Approach</button>
               <button onClick={() => scrollToSection('about')} className="text-sm transition hover:opacity-70" style={{ color: colors.charcoalLight }}>About</button>
               <button onClick={() => scrollToSection('writing')} className="text-sm transition hover:opacity-70" style={{ color: colors.charcoalLight }}>Writing</button>
+              <Link to="/services" className="text-sm transition hover:opacity-70" style={{ color: colors.teal }}>AI Help for Business Owners</Link>
               <a 
                 href="https://calendar.app.google/h6RukwgVRjQDMMya8"
                 target="_blank"
@@ -234,6 +235,7 @@ export default function Portfolio() {
               <button onClick={() => scrollToSection('about')} className="text-left" style={{ color: colors.charcoalLight }}>About</button>
               <button onClick={() => scrollToSection('writing')} className="text-left" style={{ color: colors.charcoalLight }}>Writing</button>
               <button onClick={() => scrollToSection('contact')} className="text-left" style={{ color: colors.charcoalLight }}>Contact</button>
+              <Link to="/services" className="text-left" style={{ color: colors.teal }}>AI Help for Business Owners</Link>
             </div>
           )}
         </div>
@@ -658,10 +660,10 @@ export default function Portfolio() {
                 I'm also a translator. I turn executive vision into roadmaps engineers can build, and I turn technical constraints into business terms executives can act on. Both sides need someone in the middle who speaks both languages. I make it safe to say "I don't know" because that's where the best work starts.
               </p>
               <p>
-                I stepped away from my last role to intentionally invest deeper in AI at every level: executive strategy, product management, and technical architecture. I trained with Polly Allen, the Principal PM who helped build Alexa, and started building production systems myself. My document intelligence platform is designed with a simple rule: if it can't cite a source, it doesn't answer. It's currently serving enterprise clients.
+                Most recently, I was Director of AI Strategy and Data Governance at a regulated energy company. I built the AI program from the ground up: the rules, the tool reviews, the training, and the solutions. Before that, I trained with Polly Allen, the Principal PM who helped build Alexa, and started building production systems myself. My document intelligence platform is designed with a simple rule: if it can't cite a source, it doesn't answer. It's currently serving enterprise clients.
               </p>
               <p style={{ color: colors.charcoal }}>
-                I'm looking for a leadership role where I can bring all of this together: product strategy, GenAI, team building, and a human-centered approach to getting things done.
+                I'm looking for a leadership role where I can bring all of this together: product strategy, GenAI, team building, and a human-centered approach to getting things done. I also help business owners get started with AI safely. <Link to="/services" className="underline" style={{ color: colors.teal }}>See how I can help</Link>.
               </p>
             </div>
           </AnimatedSection>
@@ -783,7 +785,7 @@ export default function Portfolio() {
 
       {/* Footer */}
       <footer className="py-6 px-8 text-center" style={{ backgroundColor: '#2D2D2D' }}>
-        <p className="text-sm" style={{ color: colors.muted }}>© 2025 Courtney Kingsbury</p>
+        <p className="text-sm" style={{ color: colors.muted }}>© 2026 Courtney Kingsbury</p>
       </footer>
 
     </div>
