@@ -321,7 +321,7 @@ That's not basic. That's how it works.`
   },
   {
     slug: "switching-from-chatgpt-to-claude",
-    title: "I Moved 3 People From ChatGPT to Claude Today. Some AIs Just Have a Conscience.",
+    title: "I Moved 3 People From ChatGPT to Claude. Here's What Actually Changed.",
     description: "The honest version of switching AI tools, with the trade-offs included.",
     category: "AI & Work",
     date: "March 2026",
