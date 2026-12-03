@@ -1,159 +1,5 @@
 export const blogPosts = [
   {
-    slug: "switching-from-chatgpt-to-claude",
-    title: "I Moved 3 People From ChatGPT to Claude Today. Some AIs Just Have a Conscience.",
-    description: "The honest version of switching AI tools, with the trade-offs included.",
-    category: "AI & Work",
-    date: "March 2026",
-    content: `I'm not going to tell you ChatGPT is bad.
-
-But I will tell you that over the last 24 hours, I helped three real people make the switch to Claude, and every single one of them noticed something felt different. Not just the answers. The way it answers.
-
-This is the post I wish had existed before I started. The honest version, with the trade-offs included.
-
-## Have You Ever Wondered If You Just Got Used to It?
-
-That's the question that started all of this for me. Not "which AI is better" but whether I'd ever actually evaluated my choice, or just stuck with what I started with.
-
-Most of us pick a tool, learn it, and stop questioning it. That's not laziness. That's just how habits work. But it's worth asking every now and then: is this still the right fit, or is it just familiar?
-
-## The Trade-Off Nobody Warned Me About
-
-Let's be direct: when you switch AI tools, you start from zero.
-
-Your conversation history doesn't transfer. Any memory your current AI has built up about how you work? Gone. Saved workflows, custom setups, the prompts you've refined over months. You're rebuilding from scratch.
-
-That's a real cost. It's not a dealbreaker, but I'd be doing you a disservice to pretend it isn't real. Think of it like switching phones. The new one might genuinely suit you better, but for a week or two, you'll be relearning where everything lives.
-
-## What the 24 Hours Actually Looked Like
-
-Three people. Different backgrounds. Different use cases. Here's what surprised all of us:
-
-The learning curve was shorter than expected. Within a day, each person had found their footing. Claude responds well to a bit more context upfront, and it will push back when something seems off, which felt strange at first, and useful shortly after.
-
-The habits were the hardest part. Not the technology. The muscle memory. The instinct to open a certain tab, type a certain way. That takes about a week to rewire. Every person I helped hit a moment around day two where they almost quit, and by day four, didn't want to go back.
-
-Something felt different about the responses. This is the part that's harder to quantify. Claude seemed less interested in telling people what they wanted to hear. It acknowledged uncertainty more readily. It pushed back more. Whether that's a feature or a bug depends entirely on what you're looking for in an AI.
-
-## Who Should Actually Consider Making the Switch
-
-Consider switching if you use AI for writing, research, or complex thinking. If you've felt like your AI agrees with you a little too easily. If you want something that treats you like an adult. If you're just curious. Honestly, that's enough.
-
-Stick with what you have if you've built deep integrations that would take real time to rebuild. If you're genuinely happy and "good enough" is good enough. If you don't have a week for the adjustment period right now.
-
-## What I'd Tell You to Do
-
-Don't delete anything. Don't commit to anything. Try it for one week on one specific task, something you do regularly, so you have a real basis for comparison.
-
-That's all I asked the three people I helped to do. One week. One task. See how it feels.
-
-Two of them have already made the full switch. One is still deciding. All three said the week was worth it.
-
-I put together a step-by-step guide based on everything that worked (and didn't) in those 24 hours. It covers the setup, what to expect in your first week, and how to move your most important workflows over without losing your mind.
-
-It's free. Grab it below.`
-  },
-  {
-    slug: "use-chatgpt-like-google",
-    title: "Yes, I Use ChatGPT Like Google. And It Works.",
-    description: "Why asking 'basic' questions isn't wrong—it's exactly how you get ahead in AI.",
-    category: "AI & Work",
-    date: "December 10, 2025",
-    content: `I keep hearing people scoff at others for using ChatGPT "like Google." The implication is clear: if you're not writing elaborate prompts or building complex chains, you're doing it wrong.
-
-Here's the thing: I build AI systems. I've trained with the Principal PM from Amazon Alexa. I have 15 years in product leadership. And I still use ChatGPT like Google sometimes. Because it works.
-
-## Why Simple Queries Work
-
-Last week I was building a chatbot for a municipal tree grant program. Real users, real stakes. I wanted the bot to feel helpful, not robotic, but I didn't know the formal terminology for what I was trying to achieve.
-
-So I asked: "How do I make a chatbot sound natural instead of like a form filling out a form?"
-
-That's not a sophisticated prompt. It's basically a Google search phrased as a question.
-
-In 10 seconds, I got exactly what I needed: conversational design principles, turn-taking, acknowledgment, context awareness, error recovery. Now I had the framework. Now I had the vocabulary. Now I knew what to search for next.
-
-That's not using it wrong. That's using it smart.
-
-## The Real Problem with Gatekeeping
-
-You can't ask sophisticated questions if you don't know what you're looking for. That's not a personal failing. That's just how learning works.
-
-"Basic" questions aren't basic when you're exploring new territory. They're how you figure out what's possible. They're how you learn the vocabulary. They're how you get oriented before you can go deep.
-
-I've spent years translating between executives and engineers, watching projects fail because someone was too embarrassed to admit they didn't understand a key concept. The teams that win aren't the ones with the smartest individuals. They're the ones where everyone admits what they don't know.
-
-When people feel safe asking questions, problems surface faster. Misunderstandings get caught before they become expensive. The whole team moves quicker because nobody is wasting energy performing competence they don't have.
-
-AI gatekeeping creates the opposite.
-
-## So Yes, Use It Like Google
-
-Use ChatGPT to ask what things are called. Use it to explain concepts you've heard but don't understand. Use it to figure out where to start when you have no idea where to start.
-
-Then, once you know what you're looking for, go deeper. Get sophisticated. Build elaborate prompts and push the model to its limits.
-
-But don't let anyone tell you that starting simple is wrong.
-
-Ask the simple question. Get the framework. Build the thing.
-
-That's not basic. That's how it works.`
-  },
-  {
-    slug: "why-i-end-meetings-early",
-    title: "Why I End Meetings Early",
-    description: "Booking long and ending early respects cognitive load and gets better results.",
-    category: "Leadership",
-    date: "November 2025",
-    content: `I overbook meetings on purpose.
-
-Not because I expect them to run long. Because I expect them to end early, and I want that buffer built in. If the meeting runs the full time, great. No scrambling, no "let's circle back." But most meetings don't need every minute they're scheduled for.
-
-More time doesn't mean it needs to be filled.
-
-## The Rules
-
-I keep a tight leash on staying on task. Tangents are fine if they're productive. Filler is not. When we've covered what we need to cover, we're done.
-
-When a meeting ends early, my rule is simple: prioritize your mental health first. Take a bio break. Get some water. Step outside for a minute. Then, if you have time, start documenting your thoughts while they're fresh. That three-word scribble that makes sense right now will be meaningless two hours later. Capture it while you remember what it means.
-
-After that, do some actual work. The thing everyone complains they never have time for because they're in meetings all day.
-
-## What I Do Differently for Accessibility
-
-I stay on the call until the end of time.
-
-Not everyone processes information the same way. Some of my neurodivergent team members need someone to body double with. They work better when someone else is there, even if we're both on mute doing our own thing. So I stay. The floor is always open to ask questions about the project, or we just exist in the same space while people get their work done.
-
-I'm known for this. And honestly, I think it's one of the reasons my teams actually like working with me.
-
-## Letting People Be Human
-
-You're hungry? Cool, eat. I don't need you hangry and distracted. Eat your lunch.
-
-You need a bio break? Great. Turn your transcript on so you can catch up when you come back. Don't interrupt the meeting to announce your departure. Just go.
-
-You need to turn your camera off to feel more comfortable? Do it. I care about your presence, not your face.
-
-This isn't complicated. It's just treating people like adults with bodies and needs.
-
-## The Results
-
-I ran a 17-person cross-functional team this way. The feedback was consistent: people felt more engaged and less burned out. Not because the work was easier, but because they had time to actually do it. They felt human. They ate when they were hungry. They took breaks when they needed them. They didn't spend every day in back-to-back meetings with no time to think.
-
-We also saved $250K annually in meeting costs and freed up 2,600 hours. But honestly, the engagement and burnout numbers mattered more to me.
-
-## My Philosophy
-
-My job as a leader is simple: keep my team on task and keep them from burning out.
-
-Sometimes that means running a tight meeting. Sometimes that means telling someone to take a break because they're too deep in it and need permission to step away. Sometimes it's sitting on a call, mics off, just being there while someone works because that's what they need.
-
-Productivity isn't about filling every minute. It's about protecting the time and energy people need to do their best work.
-
-That's why I end meetings early. And that's why I stay.`
-  },
-  {
     slug: "honest-ignorance-framework",
     title: "The Honest Ignorance Framework",
     description: "How admitting what you don't know speeds up decision-making.",
@@ -212,6 +58,60 @@ Honest ignorance beats fake expertise every time.
 So no, don't fake it till you make it. Say what you don't know. Ask for help. Point to where you're stuck.
 
 That's not weakness. That's how you actually get ahead.`
+  },
+  {
+    slug: "why-i-end-meetings-early",
+    title: "Why I End Meetings Early",
+    description: "Booking long and ending early respects cognitive load and gets better results.",
+    category: "Leadership",
+    date: "November 2025",
+    content: `I overbook meetings on purpose.
+
+Not because I expect them to run long. Because I expect them to end early, and I want that buffer built in. If the meeting runs the full time, great. No scrambling, no "let's circle back." But most meetings don't need every minute they're scheduled for.
+
+More time doesn't mean it needs to be filled.
+
+## The Rules
+
+I keep a tight leash on staying on task. Tangents are fine if they're productive. Filler is not. When we've covered what we need to cover, we're done.
+
+When a meeting ends early, my rule is simple: prioritize your mental health first. Take a bio break. Get some water. Step outside for a minute. Then, if you have time, start documenting your thoughts while they're fresh. That three-word scribble that makes sense right now will be meaningless two hours later. Capture it while you remember what it means.
+
+After that, do some actual work. The thing everyone complains they never have time for because they're in meetings all day.
+
+## What I Do Differently for Accessibility
+
+I stay on the call until the end of time.
+
+Not everyone processes information the same way. Some of my neurodivergent team members need someone to body double with. They work better when someone else is there, even if we're both on mute doing our own thing. So I stay. The floor is always open to ask questions about the project, or we just exist in the same space while people get their work done.
+
+I'm known for this. And honestly, I think it's one of the reasons my teams actually like working with me.
+
+## Letting People Be Human
+
+You're hungry? Cool, eat. I don't need you hangry and distracted. Eat your lunch.
+
+You need a bio break? Great. Turn your transcript on so you can catch up when you come back. Don't interrupt the meeting to announce your departure. Just go.
+
+You need to turn your camera off to feel more comfortable? Do it. I care about your presence, not your face.
+
+This isn't complicated. It's just treating people like adults with bodies and needs.
+
+## The Results
+
+I ran a 17-person cross-functional team this way. The feedback was consistent: people felt more engaged and less burned out. Not because the work was easier, but because they had time to actually do it. They felt human. They ate when they were hungry. They took breaks when they needed them. They didn't spend every day in back-to-back meetings with no time to think.
+
+We also saved $250K annually in meeting costs and freed up 2,600 hours. But honestly, the engagement and burnout numbers mattered more to me.
+
+## My Philosophy
+
+My job as a leader is simple: keep my team on task and keep them from burning out.
+
+Sometimes that means running a tight meeting. Sometimes that means telling someone to take a break because they're too deep in it and need permission to step away. Sometimes it's sitting on a call, mics off, just being there while someone works because that's what they need.
+
+Productivity isn't about filling every minute. It's about protecting the time and energy people need to do their best work.
+
+That's why I end meetings early. And that's why I stay.`
   },
   {
     slug: "critical-ai-feedback",
@@ -372,5 +272,105 @@ Gen Z already instinctively understands the balance we're aiming for. Work smart
 They're not lazy. They're efficient. They're boundaried. They're exactly what a workforce augmented by AI needs.
 
 That's not a problem to solve. That's exactly the bright future we've been hoping for.`
+  },
+  {
+    slug: "use-chatgpt-like-google",
+    title: "Yes, I Use ChatGPT Like Google. And It Works.",
+    description: "Why asking 'basic' questions isn't wrong—it's exactly how you get ahead in AI.",
+    category: "AI & Work",
+    date: "December 10, 2025",
+    content: `I keep hearing people scoff at others for using ChatGPT "like Google." The implication is clear: if you're not writing elaborate prompts or building complex chains, you're doing it wrong.
+
+Here's the thing: I build AI systems. I've trained with the Principal PM from Amazon Alexa. I have 15 years in product leadership. And I still use ChatGPT like Google sometimes. Because it works.
+
+## Why Simple Queries Work
+
+Last week I was building a chatbot for a municipal tree grant program. Real users, real stakes. I wanted the bot to feel helpful, not robotic, but I didn't know the formal terminology for what I was trying to achieve.
+
+So I asked: "How do I make a chatbot sound natural instead of like a form filling out a form?"
+
+That's not a sophisticated prompt. It's basically a Google search phrased as a question.
+
+In 10 seconds, I got exactly what I needed: conversational design principles, turn-taking, acknowledgment, context awareness, error recovery. Now I had the framework. Now I had the vocabulary. Now I knew what to search for next.
+
+That's not using it wrong. That's using it smart.
+
+## The Real Problem with Gatekeeping
+
+You can't ask sophisticated questions if you don't know what you're looking for. That's not a personal failing. That's just how learning works.
+
+"Basic" questions aren't basic when you're exploring new territory. They're how you figure out what's possible. They're how you learn the vocabulary. They're how you get oriented before you can go deep.
+
+I've spent years translating between executives and engineers, watching projects fail because someone was too embarrassed to admit they didn't understand a key concept. The teams that win aren't the ones with the smartest individuals. They're the ones where everyone admits what they don't know.
+
+When people feel safe asking questions, problems surface faster. Misunderstandings get caught before they become expensive. The whole team moves quicker because nobody is wasting energy performing competence they don't have.
+
+AI gatekeeping creates the opposite.
+
+## So Yes, Use It Like Google
+
+Use ChatGPT to ask what things are called. Use it to explain concepts you've heard but don't understand. Use it to figure out where to start when you have no idea where to start.
+
+Then, once you know what you're looking for, go deeper. Get sophisticated. Build elaborate prompts and push the model to its limits.
+
+But don't let anyone tell you that starting simple is wrong.
+
+Ask the simple question. Get the framework. Build the thing.
+
+That's not basic. That's how it works.`
+  },
+  {
+    slug: "switching-from-chatgpt-to-claude",
+    title: "I Moved 3 People From ChatGPT to Claude Today. Some AIs Just Have a Conscience.",
+    description: "The honest version of switching AI tools, with the trade-offs included.",
+    category: "AI & Work",
+    date: "March 2026",
+    content: `I'm not going to tell you ChatGPT is bad.
+
+But I will tell you that over the last 24 hours, I helped three real people make the switch to Claude, and every single one of them noticed something felt different. Not just the answers. The way it answers.
+
+This is the post I wish had existed before I started. The honest version, with the trade-offs included.
+
+## Have You Ever Wondered If You Just Got Used to It?
+
+That's the question that started all of this for me. Not "which AI is better" but whether I'd ever actually evaluated my choice, or just stuck with what I started with.
+
+Most of us pick a tool, learn it, and stop questioning it. That's not laziness. That's just how habits work. But it's worth asking every now and then: is this still the right fit, or is it just familiar?
+
+## The Trade-Off Nobody Warned Me About
+
+Let's be direct: when you switch AI tools, you start from zero.
+
+Your conversation history doesn't transfer. Any memory your current AI has built up about how you work? Gone. Saved workflows, custom setups, the prompts you've refined over months. You're rebuilding from scratch.
+
+That's a real cost. It's not a dealbreaker, but I'd be doing you a disservice to pretend it isn't real. Think of it like switching phones. The new one might genuinely suit you better, but for a week or two, you'll be relearning where everything lives.
+
+## What the 24 Hours Actually Looked Like
+
+Three people. Different backgrounds. Different use cases. Here's what surprised all of us:
+
+The learning curve was shorter than expected. Within a day, each person had found their footing. Claude responds well to a bit more context upfront, and it will push back when something seems off, which felt strange at first, and useful shortly after.
+
+The habits were the hardest part. Not the technology. The muscle memory. The instinct to open a certain tab, type a certain way. That takes about a week to rewire. Every person I helped hit a moment around day two where they almost quit, and by day four, didn't want to go back.
+
+Something felt different about the responses. This is the part that's harder to quantify. Claude seemed less interested in telling people what they wanted to hear. It acknowledged uncertainty more readily. It pushed back more. Whether that's a feature or a bug depends entirely on what you're looking for in an AI.
+
+## Who Should Actually Consider Making the Switch
+
+Consider switching if you use AI for writing, research, or complex thinking. If you've felt like your AI agrees with you a little too easily. If you want something that treats you like an adult. If you're just curious. Honestly, that's enough.
+
+Stick with what you have if you've built deep integrations that would take real time to rebuild. If you're genuinely happy and "good enough" is good enough. If you don't have a week for the adjustment period right now.
+
+## What I'd Tell You to Do
+
+Don't delete anything. Don't commit to anything. Try it for one week on one specific task, something you do regularly, so you have a real basis for comparison.
+
+That's all I asked the three people I helped to do. One week. One task. See how it feels.
+
+Two of them have already made the full switch. One is still deciding. All three said the week was worth it.
+
+I put together a step-by-step guide based on everything that worked (and didn't) in those 24 hours. It covers the setup, what to expect in your first week, and how to move your most important workflows over without losing your mind.
+
+It's free. Grab it below.`
   }
 ];
