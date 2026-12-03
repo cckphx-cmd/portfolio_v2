@@ -155,7 +155,7 @@ export default function Portfolio() {
       category: "AI Governance · Security First",
       title: "Governance That Speeds Teams Up",
       summary: "Designed guardrails that cleared the path for simple builds instead of blocking them.",
-      executive: "Moved routine, low-risk builds from waiting for approval to documenting as they build, with monthly spot checks. Teams moved faster and risk stayed visible. Starting every build with governance and security earned trust with the security team and meant nothing had to be torn down to pass review.",
+      executive: "Moved routine, low-risk builds from waiting for approval to documenting as they build, with monthly spot checks. Teams moved faster and risk stayed visible. I start every build with governance and security questions, not end with them, so nothing has to be torn down to pass review.",
       technical: "Wrote the AI use policy and standards. Set clear approval rules: security approves the tool, AI strategy approves the AI, and rejecting an AI feature removes only that feature, not the whole tool. Required a written reason for every denial so tools can be re-reviewed when they change. Kept fast-changing details in an appendix so the policy never needs re-signing for an update.",
       pmWhy: "Most governance fails by being slow, not by being weak. When the safe path is also the fast path, people stop going around it.",
       impact: ["Security-first builds", "Tiered review", "Re-reviewable decisions", "Policy + standards"],
