@@ -794,12 +794,12 @@ export default function Portfolio() {
                 Book a Time
               </a>
               <a 
-                href="mailto:cckphx@gmail.com"
+                href="mailto:ai@courtneykingsbury.com"
                 className="inline-flex items-center gap-2 px-8 py-4 rounded-full transition hover:opacity-90"
                 style={{ backgroundColor: colors.cream, color: colors.charcoal }}
               >
                 <Mail size={20} />
-                cckphx@gmail.com
+                ai@courtneykingsbury.com
               </a>
               <a 
                 href="https://www.linkedin.com/in/courtney-kingsbury/"

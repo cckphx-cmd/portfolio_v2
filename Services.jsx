@@ -16,7 +16,7 @@ const colors = {
 };
 
 const BOOKING_LINK = 'https://calendar.app.google/h6RukwgVRjQDMMya8';
-const EMAIL = 'cckphx@gmail.com';
+const EMAIL = 'ai@courtneykingsbury.com';
 
 function AnimatedSection({ children, className = '', delay = 0 }) {
   const ref = useRef(null);
