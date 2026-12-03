@@ -318,7 +318,7 @@ export default function Portfolio() {
 
               <AnimatedSection delay={300}>
                 <p className="text-lg mb-8 leading-relaxed" style={{ color: colors.muted }}>
-                  15+ years of product leadership across financial services, SaaS, and energy. Trained by Polly Allen, Principal PM on Amazon Alexa.
+                  19 years across regulated energy, enterprise SaaS, and financial services. Trained by Polly Allen, Principal PM on Amazon Alexa.
                 </p>
               </AnimatedSection>
 
@@ -357,8 +357,8 @@ export default function Portfolio() {
           <AnimatedSection>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
               <div>
-                <p className="font-serif text-4xl lg:text-5xl mb-1" style={{ color: colors.charcoal }}>15</p>
-                <p className="text-sm uppercase tracking-wide" style={{ color: colors.muted }}>Years Building Products</p>
+                <p className="font-serif text-4xl lg:text-5xl mb-1" style={{ color: colors.charcoal }}>19</p>
+                <p className="text-sm uppercase tracking-wide" style={{ color: colors.muted }}>Years of Experience</p>
               </div>
               <div>
                 <p className="font-serif text-4xl lg:text-5xl mb-1" style={{ color: colors.charcoal }}>80%</p>
@@ -693,7 +693,7 @@ export default function Portfolio() {
                 Most recently, I was Director of AI Strategy and Data Governance at a regulated energy company. I built the AI program from zero in eight months: strategy, policy, training, and tools in production. I trained 80% of the company, reached 92.9% monthly active use among licensed users, and the program paid for itself on employee-reported time savings alone.
               </p>
               <p>
-                Before that, I spent 15 years across American Express, AmEx Global Business Travel, and SaaS. I led cross-functional teams through SAFe transformations, shipped products that drove 6-figure revenue, and automated processes that cut 18-month timelines to 1 month. I've managed $1.2M+ budgets, navigated GDPR and federal compliance, and built a leadership style that consistently gets feedback like "I've never felt this supported at work."
+                Before that, I spent seven years leading product for a global SaaS localization platform. I led a 17-person remote team, brought SAFe Agile to the company, built an AI translation workflow that cut 18-month delays to one month, and launched a product with six-figure first-year revenue. I managed $1.2M+ budgets, navigated GDPR and federal compliance, and built a leadership style that consistently gets feedback like "I've never felt this supported at work." I started at American Express, moving from customer service leadership into financial analysis for corporate portfolios over $500M in spend.
               </p>
               <p>
                 My path here wasn't typical: call center, then training and analytics, then product and AI. That's why I build for the people who will actually use the tools. I'm a translator between executives and engineers, and I make it safe to say "I don't know," because that's where the best work starts.
