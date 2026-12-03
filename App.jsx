@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { Mail, Linkedin, ChevronDown, ChevronUp, Menu, X, Mic, PenLine, Users, ExternalLink, Download } from 'lucide-react';
+import { Mail, Linkedin, ChevronDown, ChevronUp, Menu, X, Mic, PenLine, Users, ExternalLink } from 'lucide-react';
 import { blogPosts } from './blogData';
 
 function useOnScreen(ref) {
@@ -143,10 +143,10 @@ export default function Portfolio() {
       category: "AI Strategy · Enterprise · Regulated Energy",
       title: "Enterprise AI Program, Built From Zero",
       summary: "Stood up a company-wide AI program in eight months, largely solo: strategy, guardrails, training, and tools in production.",
-      executive: "The program paid for itself within eight months on the time savings employee builders reported alone, before counting company-wide productivity gains. Presented the multi-year AI strategy to leadership and prepared program updates for the board and the private equity sponsor.",
+      executive: "Presented the multi-year AI strategy to leadership and prepared program updates for the board and the private equity sponsor.",
       technical: "A staged AI strategy with success metrics at every stage. An approved-tool catalog, a request intake process with a prioritization scorecard, a risk register, and a self-serve AI hub where employees find training, approved tools, and help. Production tools for contract work, document intake, and shared team assistants.",
       pmWhy: "Strategy, governance, and training launched together instead of one after another. One at a time would have meant people using AI with no rules, or rules with nobody using AI.",
-      impact: ["Built in 8 months", "Paid for itself", "Board-level updates", "3-country workforce"],
+      impact: ["Built in 8 months", "Pilot to company-wide", "Board-level updates", "3-country workforce"],
       link: null,
       linkText: null
     },
@@ -156,7 +156,7 @@ export default function Portfolio() {
       title: "Governance That Speeds Teams Up",
       summary: "Designed guardrails that cleared the path for simple builds instead of blocking them.",
       executive: "Moved routine, low-risk builds from waiting for approval to documenting as they build, with monthly spot checks. Teams moved faster and risk stayed visible. I start every build with governance and security questions, not end with them, so nothing has to be torn down to pass review.",
-      technical: "Wrote the AI use policy and standards. Set clear approval rules: security approves the tool, AI strategy approves the AI, and rejecting an AI feature removes only that feature, not the whole tool. Required a written reason for every denial so tools can be re-reviewed when they change. Kept fast-changing details in an appendix so the policy never needs re-signing for an update. Brought in Claude Enterprise alongside Copilot, kept separate from the most sensitive data.",
+      technical: "Wrote the AI use policy and standards. Set clear approval rules: security approves the tool, AI strategy approves the AI, and rejecting an AI feature removes only that feature, not the whole tool. Required a written reason for every denial so tools can be re-reviewed when they change. Kept fast-changing details in an appendix so the policy never needs re-signing for an update.",
       pmWhy: "Most governance fails by being slow, not by being weak. When the safe path is also the fast path, people stop going around it.",
       impact: ["Security-first builds", "Tiered review", "Re-reviewable decisions", "Policy + standards"],
       link: null,
@@ -343,16 +343,6 @@ export default function Portfolio() {
                     <Linkedin size={18} />
                     LinkedIn
                   </a>
-                  <a 
-                    href="/Courtney_Kingsbury_Resume_AI_Strategy_2026.pdf"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-6 py-3 rounded-full border transition hover:opacity-70"
-                    style={{ borderColor: colors.border, color: colors.charcoalLight }}
-                  >
-                    <Download size={18} />
-                    Resume
-                  </a>
                 </div>
               </AnimatedSection>
             </div>
@@ -380,7 +370,7 @@ export default function Portfolio() {
               </div>
               <div>
                 <p className="font-serif text-4xl lg:text-5xl mb-1" style={{ color: colors.charcoal }}>8 mo</p>
-                <p className="text-sm uppercase tracking-wide" style={{ color: colors.muted }}>Program Paid for Itself</p>
+                <p className="text-sm uppercase tracking-wide" style={{ color: colors.muted }}>Pilot to Company-Wide</p>
               </div>
             </div>
           </AnimatedSection>
@@ -703,10 +693,10 @@ export default function Portfolio() {
                 When I became the first AI leader at a PE-backed, regulated renewable energy company, I inherited a Copilot pilot the test group did not like. The feedback was about as negative as it gets. Eight months later, 92.9% of licensed employees were using it every month.
               </p>
               <p>
-                That turnaround didn't come from a better model. It came from training people the fastest way I could, sitting with them one-on-one, and writing a prompting guide around their real work. Then I gave them clear guardrails: answers cite a source or stay quiet, a human checks anything that matters, and sensitive work gets a security label. That's what made people feel safe building their own solutions. The more they used it, the more it grew. About 80% of the company came through training, and the program paid for itself on the time savings our own builders reported.
+                That turnaround didn't come from a better model. It came from training people the fastest way I could, sitting with them one-on-one, and writing a prompting guide around their real work. Then I gave them clear guardrails: answers cite a source or stay quiet, a human checks anything that matters, and sensitive work gets a security label. That's what made people feel safe building their own solutions. The more they used it, the more it grew. About 80% of the company came through training.
               </p>
               <p>
-                I wrote the AI policies from scratch and brought in Claude Enterprise alongside Copilot, kept in its own vault, walled off from our most sensitive data. Governance and security came first in everything I built, because rebuilding later is the slow way.
+                I wrote the AI policies from scratch and brought in Claude Enterprise alongside Copilot. Governance and security came first in everything I built, because rebuilding later is the slow way.
               </p>
               <p>
                 I didn't take the usual road here. I started in customer service at American Express, moved into analytics, then spent seven years leading product for a global SaaS platform, where a human-in-the-loop AI workflow cut translation delays from 18 months to one. Every step taught me the same thing: if people don't trust the tool, it doesn't matter how good it is. I'm a translator between executives and engineers, and I make it safe to say "I don't know," because that's where the best work starts.
