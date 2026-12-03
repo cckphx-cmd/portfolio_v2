@@ -101,7 +101,7 @@ export default function Portfolio() {
       description: "Identify risks early. Build AI that's ethical, not just effective.",
       executive: "Your AI won't blow up in the press or get you sued. Enterprise-level safety protects your data and reputation.",
       technical: "Governance frameworks, bias testing, data privacy controls, and audit trails from day one.",
-      pmWhy: "85% of AI projects fail, often due to trust issues. Building safety in from the start is cheaper than fixing it after launch."
+      pmWhy: "Trust is the most common reason AI stalls. Building safety in from the start is cheaper than fixing it after launch."
     },
     {
       title: "Clean the Mess",
@@ -128,10 +128,10 @@ export default function Portfolio() {
       pmWhy: "Business outcomes over technical metrics. Execs need ROI, not accuracy scores."
     },
     {
-      title: "Ship It, Run It",
-      subtitle: "Launch & Operations",
-      description: "Launch with confidence. Keep it running as you grow.",
-      executive: "Products that launch on time and stay stable. No surprise maintenance costs.",
+      title: "Ship It, Spread It",
+      subtitle: "Launch, Adoption & Operations",
+      description: "Launch with training so people actually use it. Keep it running as you grow.",
+      executive: "Tools people adopt, that launch on time and stay stable. No surprise maintenance costs.",
       technical: "Monitoring, error handling, scaling infrastructure, rollback procedures from day one.",
       pmWhy: "Launch is just the beginning. Sustainable products need sustainable operations."
     }
@@ -140,6 +140,42 @@ export default function Portfolio() {
   const work = [
     {
       number: "01",
+      category: "AI Strategy · Enterprise · Regulated Energy",
+      title: "Enterprise AI Program, Built From Zero",
+      summary: "Stood up a company-wide AI program in eight months, largely solo: strategy, guardrails, training, and tools in production.",
+      executive: "The program paid for itself within eight months on the time savings employee builders reported alone, before counting company-wide productivity gains. Presented the multi-year AI strategy to leadership and prepared program updates for the board and the private equity sponsor.",
+      technical: "A staged AI strategy with success metrics at every stage. An approved-tool catalog, a request intake process with a prioritization scorecard, a risk register, and a self-serve AI hub where employees find training, approved tools, and help. Production tools for contract work, document intake, and shared team assistants.",
+      pmWhy: "Strategy, governance, and training launched together instead of one after another. One at a time would have meant people using AI with no rules, or rules with nobody using AI.",
+      impact: ["Built in 8 months", "Paid for itself", "Board-level updates", "3-country workforce"],
+      link: null,
+      linkText: null
+    },
+    {
+      number: "02",
+      category: "AI Governance · Security First",
+      title: "Governance That Speeds Teams Up",
+      summary: "Designed guardrails that cleared the path for simple builds instead of blocking them.",
+      executive: "Moved routine, low-risk builds from waiting for approval to documenting as they build, with monthly spot checks. Teams moved faster and risk stayed visible. Starting every build with governance and security earned trust with the security team and meant nothing had to be torn down to pass review.",
+      technical: "Wrote the AI use policy and standards. Set clear approval rules: security approves the tool, AI strategy approves the AI, and rejecting an AI feature removes only that feature, not the whole tool. Required a written reason for every denial so tools can be re-reviewed when they change. Kept fast-changing details in an appendix so the policy never needs re-signing for an update.",
+      pmWhy: "Most governance fails by being slow, not by being weak. When the safe path is also the fast path, people stop going around it.",
+      impact: ["Security-first builds", "Tiered review", "Re-reviewable decisions", "Policy + standards"],
+      link: null,
+      linkText: null
+    },
+    {
+      number: "03",
+      category: "Adoption · Enablement",
+      title: "Training People to Build Their Own AI",
+      summary: "Trained 80% of the company, reached 92.9% monthly active use, then taught employees to build their own AI tools.",
+      executive: "Adoption came from people watching AI solve their own problems. The first company-wide agent was built by an employee outside the AI team, which is exactly the point: the experts build, and the AI team makes it safe.",
+      technical: "A three-class program: you use it, you build it, you get certified, including a 'Break My Agent' exercise where people try to trick their own agents. A separate executive track. Plain-language visual materials for a workforce across the US, Mexico, and India. A builder program with clear levels from observer to expert, and a one-day hackathon that produced three working tools.",
+      pmWhy: "Experts know their work better than any central AI team. My job is to find the right tools, keep them safe, and give people the skills to build, not to build everything myself.",
+      impact: ["80% trained", "92.9% monthly active", "Employee-built agents", "US, Mexico, India"],
+      link: null,
+      linkText: null
+    },
+    {
+      number: "04",
       category: "Civic Tech · City Partnership",
       title: "City of Phoenix AI Partnership",
       summary: "Scaled a neighborhood tree grant from 50 to 600+ homes using AI automation.",
@@ -151,19 +187,19 @@ export default function Portfolio() {
       linkText: "View Trees Project"
     },
     {
-      number: "02",
-      category: "AI Product · Built & Shipped",
+      number: "05",
+      category: "AI Product · Built & Demoed",
       title: "Verity: AI-Powered Document Intelligence",
-      summary: "Enterprise-secure AI with zero hallucinations. Every answer cites its source, every time.",
-      executive: "Proved AI product development capability by shipping a functional product that 4 business owners asked to purchase. Zero hallucinations and 100% citation rate solve the two biggest AI adoption blockers: trust and accuracy.",
-      technical: "Dual-LLM architecture with a combination of temperature and fine-tuning to create accurate extraction with mandatory citations in a natural conversational way. RAG-based retrieval ensures every answer traces back to source documents. If it's not in the documents, Verity says so.",
+      summary: "Document AI built for trust. Every answer cites its source, and if the answer isn't in the documents, Verity says so.",
+      executive: "Proved AI product development capability by shipping a functional product that 4 business owners asked to purchase. Cited answers and an honest 'I don't know' address the two biggest AI adoption blockers: trust and accuracy.",
+      technical: "Dual-LLM architecture: one model extracts facts, one handles conversation, tuned for accurate extraction with mandatory citations. RAG-based retrieval traces every answer back to the source documents.",
       pmWhy: "Building a way for small business owners to scale without losing what makes them special. Clients who can't afford full services get access to the owner's knowledge and approach. The expert stays the expert, just multiplied.",
-      impact: ["0 hallucinations", "100% citations", "Enterprise security", "Product roadmap"],
+      impact: ["Cited answers", "Says 'I don't know'", "Built solo", "Business owner demand"],
       link: "https://verity.courtneykingsbury.com/",
-      linkText: "Try Verity Live"
+      linkText: "Try the Verity Demo"
     },
     {
-      number: "03",
+      number: "06",
       category: "AI Systems · Global Scale",
       title: "Human-in-the-Loop AI Protocol",
       summary: "Reduced translation delays from 18 months to 1 month across 38 languages.",
@@ -173,21 +209,8 @@ export default function Portfolio() {
       impact: ["38 languages", "94% faster", "10K+ lines each", "Global expansion"],
       link: null,
       linkText: null
-    },
-    {
-      number: "04",
-      category: "Organizational Change · Leadership",
-      title: "Agile Transformation & Team Leadership",
-      summary: "Introduced SAFe Agile to the company, then proved it worked with 96% on-time delivery.",
-      executive: "Transformed how the company builds products. Delivered organizational change, not just project management. Systems beat heroics. The team kept delivering even when a PM left mid-quarter.",
-      technical: "Brought and implemented SAFe 6.0 Agile practices company-wide. Created negotiable first-draft roadmaps, built psychological safety frameworks, established clear communication protocols.",
-      pmWhy: "SAFe over Scrum because cross-functional complexity needed enterprise Agile. Psychological safety made 'I don't know' safe, which actually sped up decisions.",
-      impact: ["Company-wide Agile", "17-person team", "96% on-time", "2.5 years sustained"],
-      link: null,
-      linkText: null
     }
   ];
-
 
   // Auto-rotate testimonials
   useEffect(() => {
@@ -278,24 +301,24 @@ export default function Portfolio() {
             {/* Text */}
             <div className="order-1 lg:order-2">
               <AnimatedSection>
-                <p className="text-sm uppercase tracking-widest mb-6" style={{ color: colors.teal }}>Product Director | GenAI & Platform Strategy | AI Systems in Production</p>
+                <p className="text-sm uppercase tracking-widest mb-6" style={{ color: colors.teal }}>Enterprise AI Strategy & Adoption Leader</p>
               </AnimatedSection>
               
               <AnimatedSection delay={100}>
                 <h1 className="font-serif text-5xl lg:text-6xl mb-6 leading-tight" style={{ color: colors.charcoal }}>
-                  I ship real GenAI, not PowerPoint promises.
+                  I get AI adopted, safely.
                 </h1>
               </AnimatedSection>
 
               <AnimatedSection delay={200}>
                 <p className="text-xl mb-4 leading-relaxed" style={{ color: colors.charcoalLight }}>
-                  I've spent 6+ years building AI products that work, not just demos. Document intelligence systems, conversational AI, human-in-the-loop automation.
+                  I find the right tools, design guardrails that speed teams up instead of slowing them down, and train people to build their own AI solutions. Most recently, I built an enterprise AI program from zero at a regulated energy company.
                 </p>
               </AnimatedSection>
 
               <AnimatedSection delay={300}>
                 <p className="text-lg mb-8 leading-relaxed" style={{ color: colors.muted }}>
-                  15+ years of product leadership across financial services and SaaS. Trained by Polly Allen, Principal PM on Amazon Alexa.
+                  15+ years of product leadership across financial services, SaaS, and energy. Trained by Polly Allen, Principal PM on Amazon Alexa.
                 </p>
               </AnimatedSection>
 
@@ -338,16 +361,16 @@ export default function Portfolio() {
                 <p className="text-sm uppercase tracking-wide" style={{ color: colors.muted }}>Years Building Products</p>
               </div>
               <div>
-                <p className="font-serif text-4xl lg:text-5xl mb-1" style={{ color: colors.charcoal }}>100%</p>
-                <p className="text-sm uppercase tracking-wide" style={{ color: colors.muted }}>AI Projects Shipped</p>
+                <p className="font-serif text-4xl lg:text-5xl mb-1" style={{ color: colors.charcoal }}>80%</p>
+                <p className="text-sm uppercase tracking-wide" style={{ color: colors.muted }}>Of Company Trained</p>
               </div>
               <div>
-                <p className="font-serif text-4xl lg:text-5xl mb-1" style={{ color: colors.charcoal }}>96%</p>
-                <p className="text-sm uppercase tracking-wide" style={{ color: colors.muted }}>On-Time Rate</p>
+                <p className="font-serif text-4xl lg:text-5xl mb-1" style={{ color: colors.charcoal }}>92.9%</p>
+                <p className="text-sm uppercase tracking-wide" style={{ color: colors.muted }}>Monthly Active Users</p>
               </div>
               <div>
-                <p className="font-serif text-4xl lg:text-5xl mb-1" style={{ color: colors.charcoal }}>94%</p>
-                <p className="text-sm uppercase tracking-wide" style={{ color: colors.muted }}>Faster Delivery</p>
+                <p className="font-serif text-4xl lg:text-5xl mb-1" style={{ color: colors.charcoal }}>8 mo</p>
+                <p className="text-sm uppercase tracking-wide" style={{ color: colors.muted }}>Program Paid for Itself</p>
               </div>
             </div>
           </AnimatedSection>
@@ -479,14 +502,18 @@ export default function Portfolio() {
           <AnimatedSection delay={400}>
             <div className="mt-12 p-8 rounded-2xl" style={{ backgroundColor: colors.cream }}>
               <p className="text-sm uppercase tracking-widest mb-4" style={{ color: colors.teal }}>Also Built</p>
-              <div className="grid md:grid-cols-2 gap-6">
+              <div className="grid md:grid-cols-3 gap-6">
                 <div>
-                  <h4 className="font-serif text-xl mb-2" style={{ color: colors.charcoal }}>Enterprise AI Training</h4>
-                  <p className="text-sm" style={{ color: colors.charcoalLight }}>Trained entire organization on AI adoption. Built governance frameworks, reduced shadow AI risk, spoke at conferences on implementation.</p>
+                  <h4 className="font-serif text-xl mb-2" style={{ color: colors.charcoal }}>Agile Transformation</h4>
+                  <p className="text-sm" style={{ color: colors.charcoalLight }}>Brought SAFe Agile to the company and led a 17-person team to 96% on-time delivery, sustained for 2.5 years.</p>
                 </div>
                 <div>
                   <h4 className="font-serif text-xl mb-2" style={{ color: colors.charcoal }}>Global SaaS Localization</h4>
                   <p className="text-sm" style={{ color: colors.charcoalLight }}>Localization strategy across EMEA, APAC, and LATAM. 40+ languages, culturally-aware product expansion.</p>
+                </div>
+                <div>
+                  <h4 className="font-serif text-xl mb-2" style={{ color: colors.charcoal }}>AI for Small Businesses</h4>
+                  <p className="text-sm" style={{ color: colors.charcoalLight }}>A brand voice assistant for a marketing entrepreneur, and a client-management AI hub piloting at a career coaching business.</p>
                 </div>
               </div>
             </div>
@@ -603,6 +630,15 @@ export default function Portfolio() {
           <div className="space-y-10">
             <AnimatedSection delay={100}>
               <div className="border-l-2 pl-8" style={{ borderColor: colors.teal }}>
+                <h3 className="font-serif text-2xl mb-2" style={{ color: colors.charcoal }}>Governance First Is the Fast Way</h3>
+                <p className="text-lg" style={{ color: colors.charcoalLight }}>
+                  Start with security and guardrails, and you never rebuild to pass review.
+                </p>
+              </div>
+            </AnimatedSection>
+
+            <AnimatedSection delay={150}>
+              <div className="border-l-2 pl-8" style={{ borderColor: colors.teal }}>
                 <h3 className="font-serif text-2xl mb-2" style={{ color: colors.charcoal }}>Honest Ignorance Beats False Confidence</h3>
                 <p className="text-lg" style={{ color: colors.charcoalLight }}>
                   "I don't know" is the start of learning. Teams that admit gaps move faster.
@@ -651,19 +687,19 @@ export default function Portfolio() {
           <AnimatedSection delay={100}>
             <div className="space-y-6 text-lg leading-relaxed" style={{ color: colors.charcoalLight }}>
               <p>
-                I'm a Digital/Technical Product Director who builds AI systems that work and teams that thrive.
+                I'm an AI strategy and adoption leader. I find the right tools, design guardrails that speed teams up, and train people to build their own AI solutions.
               </p>
               <p>
-                Over 15 years spanning American Express, AmEx Global Business Travel, and SaaS, I've led cross-functional teams through SAFe transformations, shipped products that drove 6-figure revenue, and automated processes that cut 18-month timelines to 1 month. I've managed $1.2M+ budgets, navigated GDPR and federal compliance, and built a leadership style that consistently gets feedback like "I've never felt this supported at work."
+                Most recently, I was Director of AI Strategy and Data Governance at a regulated energy company. I built the AI program from zero in eight months: strategy, policy, training, and tools in production. I trained 80% of the company, reached 92.9% monthly active use among licensed users, and the program paid for itself on employee-reported time savings alone.
               </p>
               <p>
-                I'm also a translator. I turn executive vision into roadmaps engineers can build, and I turn technical constraints into business terms executives can act on. Both sides need someone in the middle who speaks both languages. I make it safe to say "I don't know" because that's where the best work starts.
+                Before that, I spent 15 years across American Express, AmEx Global Business Travel, and SaaS. I led cross-functional teams through SAFe transformations, shipped products that drove 6-figure revenue, and automated processes that cut 18-month timelines to 1 month. I've managed $1.2M+ budgets, navigated GDPR and federal compliance, and built a leadership style that consistently gets feedback like "I've never felt this supported at work."
               </p>
               <p>
-                Most recently, I was Director of AI Strategy and Data Governance at a regulated energy company. I built the AI program from the ground up: the rules, the tool reviews, the training, and the solutions. Before that, I trained with Polly Allen, the Principal PM who helped build Alexa, and started building production systems myself. My document intelligence platform is designed with a simple rule: if it can't cite a source, it doesn't answer. It's currently serving enterprise clients.
+                My path here wasn't typical: call center, then training and analytics, then product and AI. That's why I build for the people who will actually use the tools. I'm a translator between executives and engineers, and I make it safe to say "I don't know," because that's where the best work starts.
               </p>
               <p style={{ color: colors.charcoal }}>
-                I'm looking for a leadership role where I can bring all of this together: product strategy, GenAI, team building, and a human-centered approach to getting things done. I also help business owners get started with AI safely. <Link to="/services" className="underline" style={{ color: colors.teal }}>See how I can help</Link>.
+                I'm looking for a Head of AI or Senior Director role where strategy, governance, and adoption live together. I also help business owners get started with AI safely. <Link to="/services" className="underline" style={{ color: colors.teal }}>See how I can help</Link>.
               </p>
             </div>
           </AnimatedSection>
@@ -739,7 +775,7 @@ export default function Portfolio() {
 
           <AnimatedSection delay={200}>
             <p className="text-xl mb-12 leading-relaxed" style={{ color: colors.border }}>
-              I'm looking for a director role, the right contract opportunity, or a senior position where I can actually make an impact. Let's skip the pitch decks and formalities. I want to hear what you're building, what problems keep you up at night, and why it matters to you.
+              I'm looking for a Head of AI or Senior Director role leading AI strategy and adoption, or the right fractional or advisory engagement. Let's skip the pitch decks and formalities. I want to hear what you're building, what problems keep you up at night, and why it matters to you.
             </p>
           </AnimatedSection>
 
