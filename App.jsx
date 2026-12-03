@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { Mail, Linkedin, ChevronDown, ChevronUp, Menu, X, Mic, PenLine, Users, ExternalLink } from 'lucide-react';
+import { Mail, Linkedin, ChevronDown, ChevronUp, Menu, X, Mic, PenLine, Users, ExternalLink, Download } from 'lucide-react';
 import { blogPosts } from './blogData';
 
 function useOnScreen(ref) {
@@ -156,7 +156,7 @@ export default function Portfolio() {
       title: "Governance That Speeds Teams Up",
       summary: "Designed guardrails that cleared the path for simple builds instead of blocking them.",
       executive: "Moved routine, low-risk builds from waiting for approval to documenting as they build, with monthly spot checks. Teams moved faster and risk stayed visible. I start every build with governance and security questions, not end with them, so nothing has to be torn down to pass review.",
-      technical: "Wrote the AI use policy and standards. Set clear approval rules: security approves the tool, AI strategy approves the AI, and rejecting an AI feature removes only that feature, not the whole tool. Required a written reason for every denial so tools can be re-reviewed when they change. Kept fast-changing details in an appendix so the policy never needs re-signing for an update.",
+      technical: "Wrote the AI use policy and standards. Set clear approval rules: security approves the tool, AI strategy approves the AI, and rejecting an AI feature removes only that feature, not the whole tool. Required a written reason for every denial so tools can be re-reviewed when they change. Kept fast-changing details in an appendix so the policy never needs re-signing for an update. Brought in Claude Enterprise alongside Copilot, kept separate from the most sensitive data.",
       pmWhy: "Most governance fails by being slow, not by being weak. When the safe path is also the fast path, people stop going around it.",
       impact: ["Security-first builds", "Tiered review", "Re-reviewable decisions", "Policy + standards"],
       link: null,
@@ -166,9 +166,9 @@ export default function Portfolio() {
       number: "03",
       category: "Adoption · Enablement",
       title: "Training People to Build Their Own AI",
-      summary: "Trained 80% of the company, reached 92.9% monthly active use, then taught employees to build their own AI tools.",
+      summary: "Turned a Copilot pilot people didn't like into 92.9% monthly active use in eight months, then taught employees to build their own AI tools.",
       executive: "Adoption came from people watching AI solve their own problems. The first company-wide agent was built by an employee outside the AI team, which is exactly the point: the experts build, and the AI team makes it safe.",
-      technical: "A three-class program: you use it, you build it, you get certified, including a 'Break My Agent' exercise where people try to trick their own agents. A separate executive track. Plain-language visual materials for a workforce across the US, Mexico, and India. A builder program with clear levels from observer to expert, and a one-day hackathon that produced three working tools.",
+      technical: "Training built around real work, one-on-one coaching, and a prompting guide. Clear guardrails: answers cite a source or stay quiet, a human checks anything that matters, and sensitive work gets a security label. A three-class program: you use it, you build it, you get certified, including a 'Break My Agent' exercise where people try to trick their own agents. A separate executive track. Plain-language visual materials for a workforce across the US, Mexico, and India. A builder program with clear levels from observer to expert, and a one-day hackathon that produced three working tools.",
       pmWhy: "Experts know their work better than any central AI team. My job is to find the right tools, keep them safe, and give people the skills to build, not to build everything myself.",
       impact: ["80% trained", "92.9% monthly active", "Employee-built agents", "US, Mexico, India"],
       link: null,
@@ -312,7 +312,7 @@ export default function Portfolio() {
 
               <AnimatedSection delay={200}>
                 <p className="text-xl mb-4 leading-relaxed" style={{ color: colors.charcoalLight }}>
-                  I find the right tools, design guardrails that speed teams up instead of slowing them down, and train people to build their own AI solutions. Most recently, I built an enterprise AI program from zero at a regulated energy company.
+                  As the first AI leader at a regulated, PE-backed energy company, I turned a Copilot pilot people didn't like into 92.9% monthly active use in eight months. I did it by training people, coaching them one-on-one, and giving them guardrails that made it safe to build their own solutions.
                 </p>
               </AnimatedSection>
 
@@ -342,6 +342,16 @@ export default function Portfolio() {
                   >
                     <Linkedin size={18} />
                     LinkedIn
+                  </a>
+                  <a 
+                    href="/Courtney_Kingsbury_Resume_AI_Strategy_2026.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 px-6 py-3 rounded-full border transition hover:opacity-70"
+                    style={{ borderColor: colors.border, color: colors.charcoalLight }}
+                  >
+                    <Download size={18} />
+                    Resume
                   </a>
                 </div>
               </AnimatedSection>
@@ -686,20 +696,23 @@ export default function Portfolio() {
           
           <AnimatedSection delay={100}>
             <div className="space-y-6 text-lg leading-relaxed" style={{ color: colors.charcoalLight }}>
-              <p>
-                I'm an AI strategy and adoption leader. I find the right tools, design guardrails that speed teams up, and train people to build their own AI solutions.
+              <p style={{ color: colors.charcoal }}>
+                I'm proudest of the people part.
               </p>
               <p>
-                Most recently, I was Director of AI Strategy and Data Governance at a regulated energy company. I built the AI program from zero in eight months: strategy, policy, training, and tools in production. I trained 80% of the company, reached 92.9% monthly active use among licensed users, and the program paid for itself on employee-reported time savings alone.
+                When I became the first AI leader at a PE-backed, regulated renewable energy company, I inherited a Copilot pilot the test group did not like. The feedback was about as negative as it gets. Eight months later, 92.9% of licensed employees were using it every month.
               </p>
               <p>
-                Before that, I spent seven years leading product for a global SaaS localization platform. I led a 17-person remote team, brought SAFe Agile to the company, built an AI translation workflow that cut 18-month delays to one month, and launched a product with six-figure first-year revenue. I managed $1.2M+ budgets, navigated GDPR and federal compliance, and built a leadership style that consistently gets feedback like "I've never felt this supported at work." I started at American Express, moving from customer service leadership into financial analysis for corporate portfolios over $500M in spend.
+                That turnaround didn't come from a better model. It came from training people the fastest way I could, sitting with them one-on-one, and writing a prompting guide around their real work. Then I gave them clear guardrails: answers cite a source or stay quiet, a human checks anything that matters, and sensitive work gets a security label. That's what made people feel safe building their own solutions. The more they used it, the more it grew. About 80% of the company came through training, and the program paid for itself on the time savings our own builders reported.
               </p>
               <p>
-                My path here wasn't typical: call center, then training and analytics, then product and AI. That's why I build for the people who will actually use the tools. I'm a translator between executives and engineers, and I make it safe to say "I don't know," because that's where the best work starts.
+                I wrote the AI policies from scratch and brought in Claude Enterprise alongside Copilot, kept in its own vault, walled off from our most sensitive data. Governance and security came first in everything I built, because rebuilding later is the slow way.
+              </p>
+              <p>
+                I didn't take the usual road here. I started in customer service at American Express, moved into analytics, then spent seven years leading product for a global SaaS platform, where a human-in-the-loop AI workflow cut translation delays from 18 months to one. Every step taught me the same thing: if people don't trust the tool, it doesn't matter how good it is. I'm a translator between executives and engineers, and I make it safe to say "I don't know," because that's where the best work starts.
               </p>
               <p style={{ color: colors.charcoal }}>
-                I'm looking for a Head of AI or Senior Director role where strategy, governance, and adoption live together. I also help business owners get started with AI safely. <Link to="/services" className="underline" style={{ color: colors.teal }}>See how I can help</Link>.
+                It was messy, real-world work, and it worked. I'm looking for a Head of AI or Senior Director role where strategy, governance, and adoption live together. I also help business owners get started with AI safely. <Link to="/services" className="underline" style={{ color: colors.teal }}>See how I can help</Link>.
               </p>
             </div>
           </AnimatedSection>

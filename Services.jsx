@@ -185,7 +185,7 @@ export default function Services() {
             <p className="text-sm uppercase tracking-widest mb-4" style={{ color: colors.teal }}>Why Me</p>
             <h2 className="font-serif text-4xl lg:text-5xl mb-6" style={{ color: colors.charcoal }}>Someone Careful in Your Corner</h2>
             <p className="text-xl mb-12 leading-relaxed max-w-3xl" style={{ color: colors.charcoalLight }}>
-              I spent this past year as the head of AI for a regulated energy company, where data mistakes were not an option. My job was deciding which AI tools were safe, setting them up, and teaching people to use them with confidence. Many of them had never used AI before. Now I do the same for business owners who want the benefits of AI without the risk or the confusion.
+              I spent this past year as the head of AI for a regulated energy company, where data mistakes were not an option. My job was deciding which AI tools were safe, setting them up, and teaching people to use them with confidence. Many of them had never used AI before, and the first version they tried left them frustrated. By the end, almost everyone was using it. Now I do the same for business owners who want the benefits of AI without the risk or the confusion.
             </p>
           </AnimatedSection>
           <div className="grid md:grid-cols-2 gap-6">
