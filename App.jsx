@@ -182,7 +182,7 @@ export default function Portfolio() {
       executive: "Community impact at scale with zero additional headcount. Turned a potential burnout situation into a successful civic partnership with the City of Phoenix.",
       technical: "Built website with integrated chatbot using conversational AI, eligibility verification logic, request forms, and tree recommendation quiz. Automated 95% of resident interactions.",
       pmWhy: "Chose chatbot over hiring help because it scaled instantly, cost less, and handled 24/7 availability. When scope expands 12x, automation beats hiring.",
-      impact: ["652 addresses", "Zero added staff", "95% automated", "City partnership"],
+      impact: ["652 addresses", "$120K+ neighborhood savings", "95% automated", "City partnership"],
       link: "https://trees.courtneykingsbury.com/",
       linkText: "View Trees Project"
     },
@@ -509,7 +509,7 @@ export default function Portfolio() {
                 </div>
                 <div>
                   <h4 className="font-serif text-xl mb-2" style={{ color: colors.charcoal }}>Global SaaS Localization</h4>
-                  <p className="text-sm" style={{ color: colors.charcoalLight }}>Localization strategy across EMEA, APAC, and LATAM. 40+ languages, culturally-aware product expansion.</p>
+                  <p className="text-sm" style={{ color: colors.charcoalLight }}>Localization strategy across EMEA, APAC, and LATAM. 38 languages, culturally-aware product expansion.</p>
                 </div>
                 <div>
                   <h4 className="font-serif text-xl mb-2" style={{ color: colors.charcoal }}>AI for Small Businesses</h4>
