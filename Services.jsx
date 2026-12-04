@@ -71,13 +71,16 @@ const steps = [
   { n: '04', title: 'Your first win', text: 'You leave with one helper that saves you time this week.' },
 ];
 
-const services = [
-  { tag: 'Start here', name: 'AI Clarity Session', price: 'From $350', unit: '90 minutes', text: 'One-on-one. We sort out which tools fit you, what is safe to type, and what to ignore. You leave with an account set up and one task done.' },
-  { tag: 'Most popular', name: 'Claude Setup and First Win', price: 'From $750', unit: 'Two sessions', text: 'I set up Claude for your business, with folders that remember your files and instructions. Then we build one helper from your real work, like customer replies or proposals.' },
-  { tag: 'Sound like you', name: 'Brand Voice Assistant', price: 'From $1,000', unit: 'One project', text: 'An assistant that writes emails, newsletters and posts in your voice, so they never sound like a robot wrote them.' },
-  { tag: 'Peace of mind', name: 'Safe AI Rules', price: 'From $500', unit: 'One project', text: 'A one-page policy and approved tool list for you and your team. It answers "is this safe?" once, so you can stop worrying.' },
-  { tag: 'Add-on', name: 'My AI Cheat Sheet', price: 'From $150', unit: 'Printed guide', text: 'A guide made for your business, with your own prompts ready to copy and use.' },
-  { tag: 'Ongoing', name: 'Monthly AI Office Hours', price: 'From $300', unit: 'Per month', text: 'A monthly check-in plus email questions as the tools change. You are never on your own.' },
+const startOptions = [
+  { tag: 'Start here', name: 'AI Clarity Session', price: '$350', unit: '90 minutes', text: 'One-on-one. We build something new or audit what you already use, and sort out what is safe and what to ignore. If there is more to do, I send a proposal once I know your problem, your style, and your timeline.' },
+  { tag: 'Peace of mind', name: 'AI Safety Setup', price: '$500', unit: 'Flat fee', text: 'A one-page AI policy and an approved tool list for you and your team, so "is this safe?" gets answered once. Covers up to 10 people, 3 AI tools, and 2 working sessions. Larger teams get a quote.' },
+  { tag: 'Coming soon', name: 'The AI Field Guide', price: 'Printable', unit: 'Instant download', text: 'A plain-language guide to using AI safely and well, built on principles that hold up through every update. Worth keeping within arm\'s reach.', link: true },
+];
+
+const nextOptions = [
+  { name: 'Claude Setup and First Win', price: 'From $750', unit: 'Two sessions', text: 'I set up Claude for your business, with folders that remember your files and instructions. Then we build one helper from your real work, like customer replies or proposals.' },
+  { name: 'Brand Voice Assistant', price: 'From $1,000', unit: 'One project', text: 'An assistant that writes emails, newsletters, and posts in your voice, so they never sound like a robot wrote them.' },
+  { name: 'Monthly AI Office Hours', price: 'From $300', unit: 'Per month', text: 'A monthly check-in plus email questions as the tools change. You are never on your own.' },
 ];
 
 const safeLevels = [
@@ -137,7 +140,7 @@ export default function Services() {
             </AnimatedSection>
             <AnimatedSection delay={200}>
               <p className="text-xl mb-8 leading-relaxed" style={{ color: colors.charcoalLight }}>
-                I help business owners start using AI in a way that feels safe and simple. No tech background needed. We go at your pace and work on your real tasks, not textbook examples.
+                I help owners and leaders pick the right tools, set simple guardrails, and skip trying to keep up with every update. No tech background needed. We go at your pace and work on your real tasks.
               </p>
             </AnimatedSection>
             <AnimatedSection delay={300}>
@@ -242,12 +245,28 @@ export default function Services() {
         <div className="max-w-6xl mx-auto">
           <AnimatedSection>
             <p className="text-sm uppercase tracking-widest mb-4" style={{ color: colors.teal }}>Services</p>
-            <h2 className="font-serif text-4xl lg:text-5xl mb-4" style={{ color: colors.charcoal }}>Pick What Fits You</h2>
-            <p className="text-lg mb-12" style={{ color: colors.charcoalLight }}>Simple, fixed-price services. You know the cost and what you get before we start.</p>
+            <h2 className="font-serif text-4xl lg:text-5xl mb-4" style={{ color: colors.charcoal }}>One Simple Way to Start</h2>
+            <p className="text-lg mb-10" style={{ color: colors.charcoalLight }}>Fixed prices. You know the cost and what you get before we start.</p>
           </AnimatedSection>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {services.map((s, i) => (
-              <AnimatedSection key={s.name} delay={(i % 3) * 100}>
+          <AnimatedSection>
+            <div className="grid md:grid-cols-2 gap-4 mb-10">
+              <div className="rounded-2xl p-6 flex gap-4 items-start" style={{ backgroundColor: colors.cream }}>
+                <span className="font-serif text-3xl" style={{ color: colors.teal }}>1</span>
+                <p className="text-lg" style={{ color: colors.charcoalLight }}>
+                  <span style={{ color: colors.charcoal }}>Book a free 20-minute call.</span> Tell me about your business and what you want AI to help with.
+                </p>
+              </div>
+              <div className="rounded-2xl p-6 flex gap-4 items-start" style={{ backgroundColor: colors.cream }}>
+                <span className="font-serif text-3xl" style={{ color: colors.teal }}>2</span>
+                <p className="text-lg" style={{ color: colors.charcoalLight }}>
+                  <span style={{ color: colors.charcoal }}>Pick the way to start that fits you.</span> Most people begin with one of these three.
+                </p>
+              </div>
+            </div>
+          </AnimatedSection>
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
+            {startOptions.map((s, i) => (
+              <AnimatedSection key={s.name} delay={i * 100}>
                 <div className="rounded-2xl p-8 h-full flex flex-col" style={{ backgroundColor: colors.cream }}>
                   <span className="self-start px-3 py-1 rounded-full text-sm mb-4" style={{ backgroundColor: colors.tealLight, color: colors.teal }}>{s.tag}</span>
                   <h3 className="font-serif text-2xl mb-2" style={{ color: colors.charcoal }}>{s.name}</h3>
@@ -255,7 +274,31 @@ export default function Services() {
                     <span className="font-serif text-3xl" style={{ color: colors.charcoal }}>{s.price}</span>
                     <span className="text-sm uppercase tracking-wide ml-2" style={{ color: colors.muted }}>{s.unit}</span>
                   </p>
-                  <p className="text-lg" style={{ color: colors.charcoalLight }}>{s.text}</p>
+                  <p className="text-lg mb-4" style={{ color: colors.charcoalLight }}>{s.text}</p>
+                  {s.link && (
+                    <a
+                      href={`mailto:${EMAIL}?subject=The%20AI%20Field%20Guide`}
+                      className="mt-auto self-start underline text-lg"
+                      style={{ color: colors.teal }}
+                    >
+                      Email me to get it first
+                    </a>
+                  )}
+                </div>
+              </AnimatedSection>
+            ))}
+          </div>
+          <AnimatedSection>
+            <h3 className="font-serif text-3xl mb-2" style={{ color: colors.charcoal }}>What Often Comes Next</h3>
+            <p className="text-lg mb-8" style={{ color: colors.charcoalLight }}>Once you have a first win, these take it further.</p>
+          </AnimatedSection>
+          <div className="grid md:grid-cols-3 gap-6">
+            {nextOptions.map((s, i) => (
+              <AnimatedSection key={s.name} delay={i * 100}>
+                <div className="rounded-2xl p-6 h-full border" style={{ borderColor: colors.border }}>
+                  <h4 className="font-serif text-xl mb-1" style={{ color: colors.charcoal }}>{s.name}</h4>
+                  <p className="text-sm uppercase tracking-wide mb-3" style={{ color: colors.muted }}>{s.price} · {s.unit}</p>
+                  <p className="text-base" style={{ color: colors.charcoalLight }}>{s.text}</p>
                 </div>
               </AnimatedSection>
             ))}
@@ -285,7 +328,7 @@ export default function Services() {
             <div className="rounded-2xl p-8 flex flex-col md:flex-row md:items-center md:justify-between gap-6" style={{ backgroundColor: colors.creamDark }}>
               <div>
                 <h3 className="font-serif text-2xl mb-1" style={{ color: colors.charcoal }}>Want the printable version?</h3>
-                <p className="text-lg" style={{ color: colors.charcoalLight }}>Email me and I will send you the free one-page guide.</p>
+                <p className="text-lg" style={{ color: colors.charcoalLight }}>Email me and I will send you the free one-page safety sheet.</p>
               </div>
               <a
                 href={`mailto:${EMAIL}?subject=Free%20AI%20safety%20guide`}
