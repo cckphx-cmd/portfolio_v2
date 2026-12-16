@@ -234,7 +234,7 @@ export default function Portfolio() {
               <button onClick={() => scrollToSection('approach')} className="text-sm transition hover:opacity-70" style={{ color: colors.charcoalLight }}>Approach</button>
               <button onClick={() => scrollToSection('about')} className="text-sm transition hover:opacity-70" style={{ color: colors.charcoalLight }}>About</button>
               <button onClick={() => scrollToSection('writing')} className="text-sm transition hover:opacity-70" style={{ color: colors.charcoalLight }}>Writing</button>
-              <Link to="/services" className="text-sm transition hover:opacity-70" style={{ color: colors.teal }}>AI Help for Business Owners</Link>
+              <Link to="/services" className="text-sm transition hover:opacity-70" style={{ color: colors.teal }}>Services</Link>
               <a 
                 href="https://calendar.app.google/h6RukwgVRjQDMMya8"
                 target="_blank"
@@ -258,7 +258,7 @@ export default function Portfolio() {
               <button onClick={() => scrollToSection('about')} className="text-left" style={{ color: colors.charcoalLight }}>About</button>
               <button onClick={() => scrollToSection('writing')} className="text-left" style={{ color: colors.charcoalLight }}>Writing</button>
               <button onClick={() => scrollToSection('contact')} className="text-left" style={{ color: colors.charcoalLight }}>Contact</button>
-              <Link to="/services" className="text-left" style={{ color: colors.teal }}>AI Help for Business Owners</Link>
+              <Link to="/services" className="text-left" style={{ color: colors.teal }}>Services</Link>
             </div>
           )}
         </div>
