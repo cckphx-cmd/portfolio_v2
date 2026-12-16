@@ -234,7 +234,6 @@ export default function Portfolio() {
               <button onClick={() => scrollToSection('approach')} className="text-sm transition hover:opacity-70" style={{ color: colors.charcoalLight }}>Approach</button>
               <button onClick={() => scrollToSection('about')} className="text-sm transition hover:opacity-70" style={{ color: colors.charcoalLight }}>About</button>
               <button onClick={() => scrollToSection('writing')} className="text-sm transition hover:opacity-70" style={{ color: colors.charcoalLight }}>Writing</button>
-              <Link to="/services" className="text-sm transition hover:opacity-70" style={{ color: colors.teal }}>Services</Link>
               <a 
                 href="https://calendar.app.google/h6RukwgVRjQDMMya8"
                 target="_blank"
@@ -258,7 +257,6 @@ export default function Portfolio() {
               <button onClick={() => scrollToSection('about')} className="text-left" style={{ color: colors.charcoalLight }}>About</button>
               <button onClick={() => scrollToSection('writing')} className="text-left" style={{ color: colors.charcoalLight }}>Writing</button>
               <button onClick={() => scrollToSection('contact')} className="text-left" style={{ color: colors.charcoalLight }}>Contact</button>
-              <Link to="/services" className="text-left" style={{ color: colors.teal }}>Services</Link>
             </div>
           )}
         </div>
@@ -702,7 +700,7 @@ export default function Portfolio() {
                 I didn't take the usual road here. I started in customer service at American Express, moved into analytics, then spent seven years leading product for a global SaaS platform, where a human-in-the-loop AI workflow cut translation delays from 18 months to one. Every step taught me the same thing: if people don't trust the tool, it doesn't matter how good it is. I'm a translator between executives and engineers, and I make it safe to say "I don't know," because that's where the best work starts.
               </p>
               <p style={{ color: colors.charcoal }}>
-                It was messy, real-world work, and it worked. I'm looking for a Head of AI or Senior Director role where strategy, governance, and adoption live together. I also help business owners get started with AI safely. <Link to="/services" className="underline" style={{ color: colors.teal }}>See how I can help</Link>.
+                It was messy, real-world work, and it worked. I'm looking for a Head of AI or Senior Director role where strategy, governance, and adoption live together.
               </p>
             </div>
           </AnimatedSection>
