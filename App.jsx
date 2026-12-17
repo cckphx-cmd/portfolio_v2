@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { Mail, Linkedin, ChevronDown, ChevronUp, Menu, X, Mic, PenLine, Users, ExternalLink } from 'lucide-react';
+import { Mail, Linkedin, ChevronDown, ChevronUp, Menu, X, Mic, PenLine, Users, ExternalLink, Check } from 'lucide-react';
 import { blogPosts } from './blogData';
 
 function useOnScreen(ref) {
@@ -234,6 +234,7 @@ export default function Portfolio() {
               <button onClick={() => scrollToSection('approach')} className="text-sm transition hover:opacity-70" style={{ color: colors.charcoalLight }}>Approach</button>
               <button onClick={() => scrollToSection('about')} className="text-sm transition hover:opacity-70" style={{ color: colors.charcoalLight }}>About</button>
               <button onClick={() => scrollToSection('writing')} className="text-sm transition hover:opacity-70" style={{ color: colors.charcoalLight }}>Writing</button>
+              <button onClick={() => scrollToSection('services')} className="text-sm transition hover:opacity-70" style={{ color: colors.charcoalLight }}>Services</button>
               <a 
                 href="https://calendar.app.google/h6RukwgVRjQDMMya8"
                 target="_blank"
@@ -256,6 +257,7 @@ export default function Portfolio() {
               <button onClick={() => scrollToSection('approach')} className="text-left" style={{ color: colors.charcoalLight }}>Approach</button>
               <button onClick={() => scrollToSection('about')} className="text-left" style={{ color: colors.charcoalLight }}>About</button>
               <button onClick={() => scrollToSection('writing')} className="text-left" style={{ color: colors.charcoalLight }}>Writing</button>
+              <button onClick={() => scrollToSection('services')} className="text-left" style={{ color: colors.charcoalLight }}>Services</button>
               <button onClick={() => scrollToSection('contact')} className="text-left" style={{ color: colors.charcoalLight }}>Contact</button>
             </div>
           )}
@@ -756,6 +758,97 @@ export default function Portfolio() {
               </AnimatedSection>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* Services */}
+      <section id="services" className="py-24 px-8" style={{ backgroundColor: colors.cream }}>
+        <div className="max-w-5xl mx-auto">
+          <AnimatedSection>
+            <p className="text-sm uppercase tracking-widest mb-4" style={{ color: colors.teal }}>Services</p>
+            <h2 className="font-serif text-4xl lg:text-5xl mb-4" style={{ color: colors.charcoal }}>Work With Me</h2>
+            <p className="text-lg mb-12" style={{ color: colors.charcoalLight }}>
+              For individuals and larger companies. Security and privacy come first, then the work that saves you time.
+            </p>
+          </AnimatedSection>
+
+          <div className="grid md:grid-cols-3 gap-6">
+            {[
+              {
+                audience: 'For individuals',
+                price: '$500 · 90 minutes',
+                title: '1:1 AI Setup',
+                hook: 'AI working for you by the end of the week.',
+                items: [
+                  'Claude or Copilot set up with privacy settings first',
+                  'A Project with your files and instructions',
+                  'Three reusable skills from your own tasks',
+                  'Two weeks of email questions',
+                ],
+              },
+              {
+                audience: 'For larger companies',
+                price: '4 weeks · Quoted after a call',
+                title: 'AI Governance Sprint',
+                hook: 'Get control of AI before an auditor or a customer asks.',
+                items: [
+                  'Review of the AI tools and agents already running',
+                  'AI use policy',
+                  'Tool intake and approval process',
+                  'AI risk register',
+                  '90-day adoption plan for Copilot or Claude',
+                ],
+              },
+              {
+                audience: 'For larger companies',
+                price: 'Monthly retainer · Quoted after a call',
+                title: 'Fractional Head of AI',
+                hook: 'A senior head of AI, without the full-time hire.',
+                items: [
+                  'AI roadmap and budget',
+                  'Governance and vendor AI reviews',
+                  'Copilot and Claude rollout and training',
+                  'A builder program so your people make their own tools safely',
+                  'Updates for your board or investors',
+                ],
+                note: 'About one day a week. 3-month minimum.',
+              },
+            ].map((service, index) => (
+              <AnimatedSection key={service.title} delay={index * 100}>
+                <div className="p-8 rounded-2xl h-full flex flex-col gap-4" style={{ backgroundColor: colors.creamDark }}>
+                  <p className="text-xs uppercase tracking-widest" style={{ color: colors.teal }}>{service.audience}</p>
+                  <span className="self-start text-sm font-semibold px-4 py-1.5 rounded-full" style={{ backgroundColor: colors.teal, color: colors.cream }}>{service.price}</span>
+                  <h3 className="font-serif text-2xl" style={{ color: colors.charcoal }}>{service.title}</h3>
+                  <p className="font-serif italic text-lg" style={{ color: colors.teal }}>{service.hook}</p>
+                  <ul className="flex flex-col gap-2">
+                    {service.items.map((item) => (
+                      <li key={item} className="flex gap-2 items-start text-sm leading-relaxed" style={{ color: colors.charcoalLight }}>
+                        <Check size={16} className="flex-none mt-1" style={{ color: colors.teal }} />
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  {service.note && (
+                    <p className="text-sm mt-auto" style={{ color: colors.muted }}>{service.note}</p>
+                  )}
+                </div>
+              </AnimatedSection>
+            ))}
+          </div>
+
+          <AnimatedSection delay={300}>
+            <div className="mt-12">
+              <a
+                href="https://calendar.app.google/h6RukwgVRjQDMMya8"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-8 py-4 rounded-full transition hover:opacity-90"
+                style={{ backgroundColor: colors.teal, color: colors.cream }}
+              >
+                Book a free 20-minute call
+              </a>
+            </div>
+          </AnimatedSection>
         </div>
       </section>
 
