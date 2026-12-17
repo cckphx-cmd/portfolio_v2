@@ -40,7 +40,7 @@ h1{margin:0;font-size:clamp(36px,5.4vw,60px);line-height:1.05;letter-spacing:-.0
 .small{margin:0;font-size:14px;color:#555}
 .photo{flex:1 1 220px;max-width:300px;display:flex;flex-direction:column;gap:12px}
 .photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px}
-.photo p{margin:0;font-size:14px;line-height:1.55;color:#555}.photo strong{color:#141414}
+.photo .mail{font-size:15px;font-weight:600}.photo p{margin:0;font-size:14px;line-height:1.55;color:#555}.photo strong{color:#141414}
 section.band{background:#F2F6F5;padding:64px 0}
 .center{text-align:center;max-width:720px;margin:0 auto 36px;display:flex;flex-direction:column;gap:10px}
 h2{margin:0;font-size:clamp(28px,3.4vw,38px);line-height:1.15;letter-spacing:-.015em}
@@ -76,7 +76,7 @@ h2{margin:0;font-size:clamp(28px,3.4vw,38px);line-height:1.15;letter-spacing:-.0
 footer{padding:48px 0 64px;display:flex;flex-wrap:wrap;gap:20px 24px;align-items:center;justify-content:space-between}
 footer p.big{margin:0;font-size:24px;font-weight:700}
 footer .links{display:flex;flex-direction:column;gap:6px;font-size:16px}footer .links p{margin:0;color:#555}
-@media (max-width:640px){.wrap{padding:0 20px}.hero{padding:24px 0 48px}.card{padding:24px}.btn.lg{display:block}.photo{max-width:none;flex-direction:row;align-items:center}.photo img{width:96px;height:120px;aspect-ratio:auto;flex:none}}
+@media (max-width:640px){.photo div.cap{display:flex;flex-direction:column;gap:8px}.wrap{padding:0 20px}.hero{padding:24px 0 48px}.card{padding:24px}.btn.lg{display:block}.photo{max-width:none;flex-direction:row;align-items:center}.photo img{width:96px;height:120px;aspect-ratio:auto;flex:none}}
 </style>
 </head>
 <body id="top">
@@ -90,12 +90,13 @@ footer .links{display:flex;flex-direction:column;gap:6px;font-size:16px}footer .
 <p class="eyebrow">Claude and Microsoft Copilot specialist</p>
 <h1>Not sure where to start with AI?</h1>
 <p class="sub">I help you use the AI you already have safely, and get real time back. You don't need a tech background.</p>
-<div class="row"><a class="btn lg" href="https://calendar.app.google/h6RukwgVRjQDMMya8">Book a free 20-minute call</a><p class="hint">We'll find where you are and where you're headed.</p></div>
-<p class="small">Specializing in Claude and Microsoft Copilot. Using something else? Ask on the free call.</p>
+<div class="row"><a class="btn lg" href="https://calendar.app.google/h6RukwgVRjQDMMya8">Book a free 20-minute consult</a><p class="hint">I'll find out where you are and where you're headed.</p></div>
+<p class="small">Specializing in Claude and Microsoft Copilot. Using something else? Let's chat about it on the free call.</p>
 </div>
 <div class="photo">
 <img src="/images/courtney-kingsbury.jpg" alt="Courtney Kingsbury">
-<p><strong>I set up, secured and trained an entire enterprise on AI in under a year.</strong> Someone you can trust with your data and your team.</p>
+<div class="cap" style="display:flex;flex-direction:column;gap:8px"><p><strong>I designed and implemented enterprise AI in a highly regulated industry, where one mistake meant financial fines.</strong> I chose the platforms, secured the systems, wrote the data rules and trained employees at every level, all in under a year.</p>
+<a class="mail" href="mailto:ai@courtneykingsbury.com">ai@courtneykingsbury.com</a></div>
 </div>
 </section>
 </div>
@@ -109,7 +110,7 @@ footer .links{display:flex;flex-direction:column;gap:6px;font-size:16px}footer .
 <p class="step">Step 1</p>
 <h3>Security Risk Audit</h3>
 <ul class="ticks"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F5C4F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Know your risk</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F5C4F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Reduce your concerns now</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F5C4F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Work with confidence</span></li></ul>
-<p>We look at how you use AI today, close the risky gaps and reset your settings. You leave with a one-page guide for your setup.</p>
+<p>I look at how you use AI today, close the risky gaps and reset your settings. You leave with a one-page guide for your setup.</p>
 <p class="price"><span>$350</span><small>90 minutes</small></p>
 <a class="btn" href="https://calendar.app.google/h6RukwgVRjQDMMya8">Start with a free call</a>
 </article><article class="card">
@@ -150,7 +151,7 @@ footer .links{display:flex;flex-direction:column;gap:6px;font-size:16px}footer .
 <p class="lead">I've done this at enterprise scale, where mistakes carry real consequences, and I did it fast.</p>
 <div class="proofs"><div class="proof"><p class="big">Under a year</p><p>to set up, secure and train an entire enterprise on AI. Platforms, security settings, data rules and training, all done by me.</p></div><div class="proof"><p class="big">92.9%</p><p>of licensed employees using Copilot every month, reached within four months.</p></div><div class="proof"><p class="big">Executives to engineers</p><p>all trained in plain language, so people actually used what they learned.</p></div><div class="proof"><p class="big">19 years</p><p>of experience, including work where mistakes carry real consequences.</p></div></div>
 <p class="trust">You get that same care and speed, sized to fit your business.</p>
-<a class="btn lg" href="https://calendar.app.google/h6RukwgVRjQDMMya8">Book a free 20-minute call</a>
+<a class="btn lg" href="https://calendar.app.google/h6RukwgVRjQDMMya8">Book a free 20-minute consult</a>
 </div>
 </section>
 <div class="wrap">
