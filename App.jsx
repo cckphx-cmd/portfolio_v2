@@ -220,6 +220,12 @@ export default function Portfolio() {
     return () => clearInterval(timer);
   }, []);
 
+  // Jump to a section named in the link, e.g. courtneykingsbury.com/#about
+  useEffect(() => {
+    const id = window.location.hash.slice(1);
+    if (id) document.getElementById(id)?.scrollIntoView();
+  }, []);
+
   return (
     <div className="min-h-screen" style={{ backgroundColor: colors.cream }}>
       

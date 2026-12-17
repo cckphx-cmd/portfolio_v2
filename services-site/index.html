@@ -1,139 +1,164 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Services | Courtney Kingsbury</title>
-<meta name="description" content="Claude and Microsoft Copilot help for small and mid-size businesses. Data safety first. Start with a free 20-minute call.">
+
+<meta name="description" content="Claude and Microsoft Copilot help for small and mid-size businesses. Know your risk, save time, then build. Start with a free 20-minute call.">
 <link rel="canonical" href="https://services.courtneykingsbury.com/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="AI Services | Courtney Kingsbury">
-<meta property="og:description" content="Claude and Microsoft Copilot help for small and mid-size businesses. Data safety first. Start with a free 20-minute call.">
+<meta property="og:description" content="Use the AI you already have safely, and get real time back. Start with a free 20-minute call.">
 <meta property="og:url" content="https://services.courtneykingsbury.com/">
 <meta property="og:image" content="https://services.courtneykingsbury.com/images/courtney-kingsbury.jpg">
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@700&amp;family=Instrument+Serif:ital@1&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@700&amp;family=Instrument+Serif:ital@0;1&amp;display=swap">
 <style>
+*{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
-body{margin:0;background:#FFFFFF}
+body{margin:0;background:#fff;color:#141414;font:17px/1.55 Inter,system-ui,sans-serif}
 a{color:#1F5C4F}a:hover{color:#123B33}
 a:focus-visible{outline:3px solid #1F5C4F;outline-offset:3px}
-img{max-width:100%}
-@media (max-width: 640px) {
-  h1 { font-size: 36px !important; line-height: 1.1 !important; }
-  h2 { font-size: 26px !important; }
-  article { padding: 24px !important; }
-  body > div > div { padding: 0 20px !important; }
-  header nav { gap: 6px 18px !important; }
-  header nav a { min-height: 44px; display: flex; align-items: center; }
-  section:first-of-type { padding: 32px 0 48px !important; gap: 32px !important; }
-}
+img{max-width:100%;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding:0 32px}
+header{padding:24px 0;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;font-size:15px}
+header .brand{margin:0;font-weight:600}header .brand a{color:#141414;text-decoration:none}header .brand span{font-weight:400;color:#555}
+nav{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center}nav a{color:#141414;text-decoration:none;min-height:44px;display:flex;align-items:center}nav a.cta{color:#1F5C4F;font-weight:600;text-decoration:underline}
+.hero{padding:56px 0 64px;display:flex;flex-wrap:wrap;gap:40px 64px;align-items:center}
+.hero .txt{flex:999 1 480px;display:flex;flex-direction:column;gap:22px}
+.eyebrow{margin:0;font-size:15px;font-weight:600;color:#1F5C4F}
+h1{margin:0;font-size:clamp(36px,5.4vw,60px);line-height:1.05;letter-spacing:-.025em}
+.sub{margin:0;font-size:clamp(19px,2vw,22px);line-height:1.45;color:#333;max-width:620px}
+.row{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center}
+.btn{display:inline-block;background:#1F5C4F;color:#fff;text-decoration:none;font-weight:600;padding:14px 24px;border-radius:6px;text-align:center}
+.btn:hover{color:#fff;background:#123B33}
+.btn.lg{font-size:17px;padding:16px 28px}
+.hint{margin:0;font-size:15px;color:#555}
+.small{margin:0;font-size:14px;color:#555}
+.photo{flex:1 1 220px;max-width:300px;display:flex;flex-direction:column;gap:12px}
+.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px}
+.photo p{margin:0;font-size:14px;line-height:1.55;color:#555}.photo strong{color:#141414}
+section.band{background:#F2F6F5;padding:64px 0}
+.center{text-align:center;max-width:720px;margin:0 auto 36px;display:flex;flex-direction:column;gap:10px}
+h2{margin:0;font-size:clamp(28px,3.4vw,38px);line-height:1.15;letter-spacing:-.015em}
+.center p{margin:0;font-size:18px;color:#444}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:20px}
+.card{background:#fff;border:1px solid #DCE6E3;border-radius:14px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.step{margin:0;font-size:13px;font-weight:700;letter-spacing:.06em;color:#1F5C4F}
+.card h3{margin:0;font-family:'Space Grotesk',Inter,sans-serif;font-size:27px;line-height:1.15}
+.card p{margin:0;font-size:16px;color:#444}
+.ticks{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+.ticks li{display:flex;gap:10px;align-items:flex-start;font-size:17px;font-weight:600;color:#1F5C4F}.ticks svg{flex:none;margin-top:4px}
+.dots{margin:0;padding-left:20px;font-size:15px;color:#444;display:flex;flex-direction:column;gap:4px}
+.price{margin-top:auto!important;padding-top:6px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
+.price span{font-family:'Instrument Serif',Georgia,serif;font-size:36px;line-height:1;color:#141414}
+.price small{font-size:13px;font-weight:600;color:#555}
+.card .btn{align-self:flex-start}
+.guide{padding:48px 0;display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between;border-bottom:1px solid #E4E4E4}
+.guide div{flex:1 1 320px;display:flex;flex-direction:column;gap:6px}
+.guide h2{font-size:28px}.guide p{margin:0;color:#444}
+.about{padding:64px 0;display:flex;flex-wrap:wrap;gap:24px 36px;align-items:flex-start}
+.about img{width:140px;height:175px;object-fit:cover;object-position:50% 25%;border-radius:10px;flex:none}
+.about div{flex:1 1 320px;max-width:720px;display:flex;flex-direction:column;gap:12px}
+.about p{margin:0;font-size:18px;line-height:1.6;color:#444}.about p.eyebrow{font-size:15px;color:#1F5C4F}
+.more{font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+.why{background:#1F5C4F;color:#fff;padding:72px 0}
+.why h2{color:#fff}.why .lead{margin:10px 0 36px;font-size:19px;color:#DCEBE6;max-width:720px}
+.proofs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:28px 32px}
+.proof{border-top:2px solid rgba(255,255,255,.35);padding-top:16px}
+.proof .big{margin:0 0 6px;font-family:'Instrument Serif',Georgia,serif;font-size:44px;line-height:1}
+.proof p{margin:0;font-size:16px;line-height:1.5;color:#E6F0ED}
+.trust{margin:40px 0 0;font-size:22px;font-weight:600}
+.why .btn{background:#fff;color:#1F5C4F;margin-top:20px}.why .btn:hover{background:#E6F0ED;color:#123B33}
+footer{padding:48px 0 64px;display:flex;flex-wrap:wrap;gap:20px 24px;align-items:center;justify-content:space-between}
+footer p.big{margin:0;font-size:24px;font-weight:700}
+footer .links{display:flex;flex-direction:column;gap:6px;font-size:16px}footer .links p{margin:0;color:#555}
+@media (max-width:640px){.wrap{padding:0 20px}.hero{padding:24px 0 48px}.card{padding:24px}.btn.lg{display:block}.photo{max-width:none;flex-direction:row;align-items:center}.photo img{width:96px;height:120px;aspect-ratio:auto;flex:none}}
 </style>
 </head>
-<body>
-<div style=" font-family: Inter, system-ui, sans-serif; color: #141414; background: #FFFFFF">
-<div style="max-width: 1040px; margin: 0 auto; padding: 0 32px">
-<header style="padding: 28px 0; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; font-size: 15px">
-<p style="margin: 0; font-weight: 600"><a href="/" style="color: #141414; text-decoration: none">Courtney Kingsbury</a> <span style="font-weight: 400; color: #555555">· AI Services</span></p>
-<nav aria-label="Main" style="display: flex; gap: 28px; flex-wrap: wrap; align-items: center"><a href="#services" style="color: #141414; text-decoration: none">Services</a><a href="#about" style="color: #141414; text-decoration: none">About</a><a href="https://calendar.app.google/h6RukwgVRjQDMMya8" style="font-weight: 600">Book a free call</a></nav>
+<body id="top">
+<div class="wrap">
+<header>
+<p class="brand"><a href="/">Courtney Kingsbury</a> <span>· AI Services</span></p>
+<nav aria-label="Main"><a href="#steps">Services</a><a href="#about">About</a><a href="#why">Why me</a><a class="cta" href="https://calendar.app.google/h6RukwgVRjQDMMya8">Book a free call</a></nav>
 </header>
-<section style="padding: 64px 0 56px; display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
-<div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
-<p style="margin: 0; font-size: 15px; font-weight: 600; color: #1F5C4F">Claude and Microsoft Copilot specialist</p>
-<h1 style="margin: 0; font-size: 60px; line-height: 1.05; font-weight: 700; letter-spacing: -0.025em">Not sure where to start? That is exactly why I can help you.</h1>
-<p style="margin: 0; font-size: 24px; line-height: 1.35; font-weight: 600; max-width: 620px">Data safety is the foundation of an AI program you can have confidence in. Every service starts there.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center"><span style="font-size: 15px; font-weight: 700; margin-right: 4px">Hands-on expertise in</span><span style="font-size: 14px; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: #F2F6F5; color: #1F5C4F">Architecture</span><span style="font-size: 14px; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: #F2F6F5; color: #1F5C4F">Security</span><span style="font-size: 14px; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: #F2F6F5; color: #1F5C4F">Data governance</span><span style="font-size: 14px; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: #F2F6F5; color: #1F5C4F">Training</span></div>
-<p style="margin: 8px 0 0"><a href="https://calendar.app.google/h6RukwgVRjQDMMya8" style="display: inline-block; text-align: center; background: #1F5C4F; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 17px; padding: 16px 28px; border-radius: 6px">Book a free 20-minute call</a></p>
-
+<section class="hero">
+<div class="txt">
+<p class="eyebrow">Claude and Microsoft Copilot specialist</p>
+<h1>Not sure where to start with AI?</h1>
+<p class="sub">I help you use the AI you already have safely, and get real time back. No tech background needed.</p>
+<div class="row"><a class="btn lg" href="https://calendar.app.google/h6RukwgVRjQDMMya8">Book a free 20-minute call</a><p class="hint">We'll find where you are and where you're headed.</p></div>
+<p class="small">Specializing in Claude and Microsoft Copilot. Using something else? Ask on the free call.</p>
 </div>
-<div style="flex: 1 1 220px; max-width: 280px; display: flex; flex-direction: column; gap: 12px"><img src="/images/courtney-kingsbury.jpg" alt="Courtney Kingsbury" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 8px; display: block"><p style="margin: 0; font-size: 14px; line-height: 1.55; color: #555555"><strong style="color: #141414; font-weight: 700">I set up, secured and trained an entire enterprise on AI in under a year.</strong> 92.9% of employees were using it every month. Someone you can trust with your data and your team.</p></div>
-</section>
-<section style="border-top: 1px solid #E4E4E4; padding: 64px 0; display: flex; flex-wrap: wrap; gap: 16px 32px; justify-content: space-between; align-items: center">
-<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
-<p style="margin: 0; font-size: 14px; font-weight: 600; color: #555555">Start here</p>
-<h2 style="margin: 0; font-size: 34px; font-weight: 700; letter-spacing: -0.015em">Free 20-minute call</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #444444">Not sure which service fits? We&#8217;ll figure it out on the call.</p>
-</div>
-<a href="https://calendar.app.google/h6RukwgVRjQDMMya8" style="font-size: 17px; font-weight: 600; min-height: 44px; display: flex; align-items: center">Book a free call →</a>
-</section>
-<section id="services" aria-labelledby="services-h" style="border-top: 1px solid #E4E4E4; padding: 64px 0; display: flex; flex-direction: column; gap: 32px">
-<div style="display: flex; flex-direction: column; gap: 10px">
-<h2 id="services-h" style="margin: 0; font-size: 34px; line-height: 1.2; font-weight: 700; letter-spacing: -0.015em">For small and mid-size businesses</h2>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #555555">Fixed prices. Security first, then the work that saves you time.</p>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 24px">
-<article style="background: #FFFFFF; border: 1px solid #E4E4E4; border-radius: 12px; padding: 32px; display: flex; flex-direction: column; gap: 18px">
-<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center"><span style="font-size: 15px; font-weight: 700; padding: 6px 14px; border-radius: 999px; background: #1F5C4F; color: #FFFFFF">$350</span><span style="font-size: 14px; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: #F2F6F5; color: #1F5C4F">Up to 10 people · 3 AI tools</span></div>
-<h3 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 28px; line-height: 1.15; font-weight: 700; letter-spacing: -0.01em">AI Risk Assessment and Safety Setup</h3>
-<p style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 25px; line-height: 1.25; color: #1F5C4F">Most businesses think their AI use is safe. Most aren’t fully secure.</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #444444"><strong style="font-weight: 700; color: #141414">For:</strong> Any business using AI, including ones that think they’re already covered.</p>
-<div style="display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #555555">You get</p><ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px">
-<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 16px; line-height: 1.45; color: #333333"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F5C4F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"/></svg><span>A check of where your data goes today</span></li>
-<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 16px; line-height: 1.45; color: #333333"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F5C4F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"/></svg><span>Clear rules your team can follow</span></li>
-<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 16px; line-height: 1.45; color: #333333"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F5C4F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"/></svg><span>Business accounts set up the safe way</span></li>
-<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 16px; line-height: 1.45; color: #333333"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F5C4F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"/></svg><span>A short team briefing</span></li>
-</ul></div>
-</article>
-<article style="background: #FFFFFF; border: 1px solid #E4E4E4; border-radius: 12px; padding: 32px; display: flex; flex-direction: column; gap: 18px">
-<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center"><span style="font-size: 15px; font-weight: 700; padding: 6px 14px; border-radius: 999px; background: #1F5C4F; color: #FFFFFF">About $1,000</span></div>
-<h3 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 28px; line-height: 1.15; font-weight: 700; letter-spacing: -0.01em">Brand Voice Build</h3>
-<p style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 25px; line-height: 1.25; color: #1F5C4F">Still rewriting what AI gives you? It hasn’t learned your voice yet.</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #444444"><strong style="font-weight: 700; color: #141414">For:</strong> Anyone who feels AI doesn’t sound like them and still edits every draft.</p>
-<div style="display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #555555">You get</p><ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px">
-<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 16px; line-height: 1.45; color: #333333"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F5C4F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"/></svg><span>Your voice captured from your best writing</span></li>
-<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 16px; line-height: 1.45; color: #333333"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F5C4F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"/></svg><span>A voice guide you keep</span></li>
-<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 16px; line-height: 1.45; color: #333333"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F5C4F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"/></svg><span>AI set up to write like you</span></li>
-<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 16px; line-height: 1.45; color: #333333"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F5C4F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"/></svg><span>A quick handoff session</span></li>
-</ul></div>
-<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #555555"><strong style="font-weight: 700; color: #141414">Proof:</strong> In use at a marketing company with strong results.</p>
-</article>
-<article style="background: #FFFFFF; border: 1px solid #E4E4E4; border-radius: 12px; padding: 32px; display: flex; flex-direction: column; gap: 18px">
-<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center"><span style="font-size: 15px; font-weight: 700; padding: 6px 14px; border-radius: 999px; background: #1F5C4F; color: #FFFFFF">Ask on the call</span><span style="font-size: 14px; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: #F2F6F5; color: #1F5C4F">Pick only the topics you need</span></div>
-<h3 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 28px; line-height: 1.15; font-weight: 700; letter-spacing: -0.01em">Claude or Copilot Crash Course</h3>
-<p style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 25px; line-height: 1.25; color: #1F5C4F">You have the tools. Now get real work out of them.</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #444444"><strong style="font-weight: 700; color: #141414">For:</strong> Teams paying for AI but not getting much from it.</p>
-<div style="display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #555555">You get</p><ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px">
-<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 16px; line-height: 1.45; color: #333333"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F5C4F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"/></svg><span>Training on your own tasks, not textbook examples</span></li>
-<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 16px; line-height: 1.45; color: #333333"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F5C4F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"/></svg><span>A plain-language guide to keep</span></li>
-<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 16px; line-height: 1.45; color: #333333"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F5C4F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"/></svg><span>Guide updates as Claude and Copilot change</span></li>
-</ul></div>
-</article>
-<article style="background: #F2F6F5; border: 1px solid #E4E4E4; border-radius: 12px; padding: 32px; display: flex; flex-direction: column; gap: 18px">
-<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center"><span style="font-size: 15px; font-weight: 700; padding: 6px 14px; border-radius: 999px; background: #1F5C4F; color: #FFFFFF">Starting at $2,500</span><span style="font-size: 14px; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: #F2F6F5; color: #1F5C4F">Quoted after the free call</span></div>
-<h3 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-size: 28px; line-height: 1.15; font-weight: 700; letter-spacing: -0.01em">Custom Builds</h3>
-<p style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 25px; line-height: 1.25; color: #1F5C4F">An AI tool built around how you actually work.</p>
-<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #444444"><strong style="font-weight: 700; color: #141414">For:</strong> Leaders with too much to track, and teams that drop handoffs.</p>
-<div style="display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #555555">Examples</p><ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px">
-<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 16px; line-height: 1.45; color: #333333"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F5C4F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"/></svg><span>AI chief of staff for one leader or a whole team</span></li>
-<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 16px; line-height: 1.45; color: #333333"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F5C4F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"/></svg><span>Advanced brand voice systems</span></li>
-</ul></div>
-<div style="display: flex; flex-direction: column; gap: 10px"><p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #555555">You get</p><ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px">
-<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 16px; line-height: 1.45; color: #333333"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F5C4F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"/></svg><span>Discovery, build and safe setup</span></li>
-<li style="display: flex; gap: 10px; align-items: flex-start; font-size: 16px; line-height: 1.45; color: #333333"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F5C4F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none; margin-top: 3px"><path d="M20 6 9 17l-5-5"/></svg><span>Training and a follow-up check-in</span></li>
-</ul></div>
-</article>
+<div class="photo">
+<img src="/images/courtney-kingsbury.jpg" alt="Courtney Kingsbury">
+<p><strong>I set up, secured and trained an entire enterprise on AI in under a year.</strong> Someone you can trust with your data and your team.</p>
 </div>
 </section>
-<section id="about" aria-labelledby="about-h" style="border-top: 1px solid #E4E4E4; padding: 64px 0 56px; display: flex; flex-wrap: wrap; gap: 24px 32px; align-items: flex-start">
-<img src="/images/courtney-kingsbury.jpg" alt="" width="120" height="150" style="width: 120px; height: 150px; border-radius: 8px; object-fit: cover; object-position: 50% 25%; flex: none">
-<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 14px; max-width: 720px">
-<p style="margin: 0; font-size: 14px; font-weight: 600; color: #1F5C4F">Claude and Copilot specialist</p>
-<h2 id="about-h" style="margin: 0; font-size: 34px; font-weight: 700; letter-spacing: -0.015em">About me</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #444444">I’m Courtney Kingsbury, a Claude and Microsoft Copilot specialist with 19 years of experience. I’ve run AI at the enterprise level: choosing the platforms, locking down the security settings, writing the data rules and training everyone from executives to engineers. Within four months, 92.9% of licensed employees were using Copilot every month. I bring that same expertise to your business, so you get AI that pays off without putting your data at risk.</p>
-<a href="https://courtneykingsbury.com" style="font-size: 16px; font-weight: 600; min-height: 44px; display: flex; align-items: center">See my full background &#8594;</a>
+</div>
+<section class="band" id="steps" aria-labelledby="steps-h">
+<div class="wrap">
+<div class="center">
+<h2 id="steps-h">3 steps to your AI confidence</h2>
+<p>Each step builds on the one before. Stop whenever you have what you need.</p>
+</div>
+<div class="grid"><article class="card">
+<p class="step">Step 1</p>
+<h3>Security Risk Audit</h3>
+<ul class="ticks"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F5C4F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Know your risk</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F5C4F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Reduce your concerns now</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F5C4F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Work with confidence</span></li></ul>
+<p>We look at how you use AI today, close the risky gaps and reset your settings. You leave with a one-page guide for your setup.</p>
+<p class="price"><span>$350</span><small>90 minutes</small></p>
+<a class="btn" href="https://calendar.app.google/h6RukwgVRjQDMMya8">Start with a free call</a>
+</article><article class="card">
+<p class="step">Step 2</p>
+<h3>Top 5 Shortcuts</h3>
+<ul class="ticks"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F5C4F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Shortcuts picked for you</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F5C4F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>No more AI slop</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F5C4F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>More time for the work you love</span></li></ul>
+<p>Your five most useful shortcuts, picked for how you work. Every one is vetted, and I keep training with advanced AI teachers, so you get what works now.</p>
+<p class="price"><span>$750</span><small>Two 90-minute sessions</small></p>
+<a class="btn" href="https://calendar.app.google/h6RukwgVRjQDMMya8">Start with a free call</a>
+</article><article class="card">
+<p class="step">Step 3</p>
+<h3>Custom Build</h3>
+<ul class="ticks"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F5C4F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Quality tools built for you</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F5C4F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>You ask, I build</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F5C4F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Fast turnaround, real impact</span></li></ul>
+<p>Once you're safe and confident, I build a tool around your work. For example:</p><ul class="dots"><li>A brand voice that is you at your best</li><li>A chief of staff assistant <em>(new, and a game changer)</em></li><li>A paperwork helper that turns days of forms and reports into hours</li></ul>
+<p class="price"><span>Starting at $2,500</span></p>
+<a class="btn" href="https://calendar.app.google/h6RukwgVRjQDMMya8">Start with a free call</a>
+</article></div>
 </div>
 </section>
-<footer style="border-top: 1px solid #E4E4E4; padding: 56px 0 72px; display: flex; flex-wrap: wrap; gap: 20px 24px; align-items: center; justify-content: space-between">
-<p style="margin: 0; font-size: 26px; font-weight: 700; letter-spacing: -0.01em; max-width: 560px; line-height: 1.25">Start with a free 20-minute call.</p>
-<div style="display: flex; flex-direction: column; gap: 8px; font-size: 16px">
-<a href="https://calendar.app.google/h6RukwgVRjQDMMya8" style="font-weight: 600">Book a free call →</a>
-<a href="mailto:ai@courtneykingsbury.com">ai@courtneykingsbury.com</a>
-<p style="margin: 0; color: #555555">Downtown Phoenix, coffee, or Zoom</p>
+<div class="wrap">
+<section class="guide" aria-labelledby="guide-h">
+<div><h2 id="guide-h">Is it safe? Free guide</h2><p>Plain answers to common AI questions from a real person who's on your side. Keep it, or pass it on.</p></div>
+<a class="btn" href="mailto:ai@courtneykingsbury.com?subject=Is%20it%20safe%3F%20guide">Ask for the free guide</a>
+</section>
+<section class="about" id="about" aria-labelledby="about-h">
+<img src="/images/courtney-kingsbury.jpg" alt="">
+<div>
+<p class="eyebrow">About me</p>
+<h2 id="about-h">Hi, I'm Courtney.</h2>
+<p>I'm a Claude and Microsoft Copilot specialist based in Phoenix. I help business owners use AI safely and get real time back, without needing a tech background. I keep training with leading AI teachers, so what I set up for you works with today's tools, not last year's.</p>
+<a class="more" href="https://courtneykingsbury.com/#about">More about me &#8594;</a>
 </div>
+</section>
+</div>
+<section class="why" id="why" aria-labelledby="why-h">
+<div class="wrap">
+<h2 id="why-h">Why me</h2>
+<p class="lead">I've done this at enterprise scale, where mistakes carry real consequences, and I did it fast.</p>
+<div class="proofs"><div class="proof"><p class="big">Under a year</p><p>to set up, secure and train an entire enterprise on AI. Platforms, security settings, data rules and training, all done by me.</p></div><div class="proof"><p class="big">92.9%</p><p>of licensed employees using Copilot every month, reached within four months.</p></div><div class="proof"><p class="big">Executives to engineers</p><p>all trained in plain language, so people actually used what they learned.</p></div><div class="proof"><p class="big">19 years</p><p>of experience, including work where mistakes carry real consequences.</p></div></div>
+<p class="trust">You get that same care and speed, sized to fit your business.</p>
+<a class="btn lg" href="https://calendar.app.google/h6RukwgVRjQDMMya8">Book a free 20-minute call</a>
+</div>
+</section>
+<div class="wrap">
+<footer>
+<p class="big">Start with a free 20-minute call.</p>
+<div class="links"><a href="https://calendar.app.google/h6RukwgVRjQDMMya8" style="font-weight:600">Book a free call &#8594;</a><a href="mailto:ai@courtneykingsbury.com">ai@courtneykingsbury.com</a><p>Downtown Phoenix, coffee, or Zoom</p></div>
 </footer>
-</div>
 </div>
 </body>
 </html>
+
