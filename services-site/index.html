@@ -136,14 +136,8 @@ img{max-width:100%}
       <p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.14em">CAUTIOUSLY CURIOUS?</p>
       <h2 style="margin: 0; font-family: 'Poppins', system-ui, sans-serif; font-size: 32px; line-height: 1.2; font-weight: 600">Get the AI do's and don'ts guide</h2>
       <p style="margin: 0; max-width: 48ch; color: #FFFFFF">Straight answers to the AI questions people ask most, and the must-knows, from someone on your side. Keep it close, share it often.</p>
-      <form id="guide-form" style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; width: 100%; max-width: 540px; margin-top: 8px">
-        <label for="guide-email" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">Your email</label>
-        <input id="guide-email" name="email" type="email" required autocomplete="email" placeholder="you@yourbusiness.com" style="flex: 1 1 260px; min-width: 0; height: 50px; box-sizing: border-box; padding: 0 20px; border-radius: 999px; border: 1.5px solid #F4F0FA; background: #FFFFFF; color: #3D2C5C; font-family: inherit; font-size: 16px">
-        <input name="website" type="text" tabindex="-1" autocomplete="off" style="display: none">
-        <button type="submit" style="height: 50px; padding: 0 24px; border-radius: 999px; border: 0; background: #F2C14E; color: #3D2C5C; font-family: inherit; font-size: 16px; font-weight: 600; cursor: pointer">Email me the guide</button>
-      </form>
-      <p id="guide-status" role="status" style="margin: 0; min-height: 1.6em; font-size: 15px; font-weight: 600"></p>
-      <p style="margin: 0; font-size: 14px; color: #FFFFFF">I send it to you personally, usually within a day. I only use your email to send the guide.</p>
+      <a href="mailto:ai@courtneykingsbury.com?subject=Guide%20request%3A%20AI%20do%27s%20and%20don%27ts&amp;body=Hi%20Courtney%2C%0A%0APlease%20send%20me%20the%20AI%20do%27s%20and%20don%27ts%20guide.%0A%0AThanks!" style="display: inline-flex; align-items: center; height: 52px; padding: 0 28px; border-radius: 999px; background: #F2C14E; color: #3D2C5C; font-weight: 600; text-decoration: none; margin-top: 8px">Email me for the guide</a>
+      <p style="margin: 0; font-size: 14px; color: #FFFFFF">Or email ai@courtneykingsbury.com. I send it personally, usually within a day.</p>
     </div>
   </section>
   </div>
@@ -201,18 +195,5 @@ img{max-width:100%}
     </div>
   </section>
 </div>
-<script>
-  const form = document.getElementById('guide-form');
-  const statusEl = document.getElementById('guide-status');
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    if (!form.email.checkValidity()) { statusEl.textContent = 'Please enter a valid email address.'; form.email.focus(); return; }
-    if (form.website.value) return;
-    const email = form.email.value.trim();
-    const body = 'Hi Courtney,\n\nPlease send me the AI do\'s and don\'ts guide.\n\nMy email: ' + email + '\n';
-    window.location.href = 'mailto:ai@courtneykingsbury.com?subject=' + encodeURIComponent("Guide request: AI do's and don'ts") + '&body=' + encodeURIComponent(body);
-    statusEl.textContent = 'Your email app should open with the request ready. Just hit send. Nothing opened? Email ai@courtneykingsbury.com.';
-  });
-</script>
 </body>
 </html>
