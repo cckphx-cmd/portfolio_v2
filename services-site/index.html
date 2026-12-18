@@ -24,7 +24,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #F2C1
 button:disabled{opacity:.7;cursor:default}
 img{max-width:100%}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
-@media (max-width: 720px){[style*="padding: 88px 32px"],[style*="padding: 64px 32px"]{padding-left:20px !important;padding-right:20px !important}#services{padding-left:20px !important;padding-right:20px !important}nav[aria-label="Main"]{padding-left:20px !important;padding-right:20px !important}#guide > div{padding:40px 20px !important}#top figure{align-items:flex-start !important;text-align:left !important}}
+@media (max-width: 720px){#top figure{align-items:flex-start !important;text-align:left !important}}
 </style>
 </head>
 <body>
@@ -143,7 +143,7 @@ img{max-width:100%}
         <button type="submit" style="height: 50px; padding: 0 24px; border-radius: 999px; border: 0; background: #F2C14E; color: #3D2C5C; font-family: inherit; font-size: 16px; font-weight: 600; cursor: pointer">Email me the guide</button>
       </form>
       <p id="guide-status" role="status" style="margin: 0; min-height: 1.6em; font-size: 15px; font-weight: 600"></p>
-      <p style="margin: 0; font-size: 14px; color: #FFFFFF">It lands in your inbox in a few minutes. I only use your email to send the guide.</p>
+      <p style="margin: 0; font-size: 14px; color: #FFFFFF">I send it to you personally, usually within a day. I only use your email to send the guide.</p>
     </div>
   </section>
   </div>
@@ -202,31 +202,16 @@ img{max-width:100%}
   </section>
 </div>
 <script>
-  // Paste the Apps Script web app URL here (it ends in /exec).
-  const GUIDE_ENDPOINT = 'PASTE_APPS_SCRIPT_WEB_APP_URL_HERE';
-
   const form = document.getElementById('guide-form');
   const statusEl = document.getElementById('guide-status');
-  form.addEventListener('submit', async (e) => {
+  form.addEventListener('submit', (e) => {
     e.preventDefault();
-    const btn = form.querySelector('button');
-    const email = form.email.value.trim();
     if (!form.email.checkValidity()) { statusEl.textContent = 'Please enter a valid email address.'; form.email.focus(); return; }
-    if (GUIDE_ENDPOINT.indexOf('PASTE_') === 0) { statusEl.textContent = 'The guide is almost ready. Email ai@courtneykingsbury.com and I will send it to you.'; return; }
-    btn.disabled = true; btn.textContent = 'Sending...';
-    try {
-      await fetch(GUIDE_ENDPOINT, {
-        method: 'POST',
-        mode: 'no-cors',
-        body: new URLSearchParams({ email: email, website: form.website.value, source: 'services page' })
-      });
-      statusEl.textContent = 'Thanks! The guide is on its way. Not there in a few minutes? Check spam, or email ai@courtneykingsbury.com.';
-      form.reset();
-      btn.textContent = 'Sent';
-    } catch (err) {
-      statusEl.textContent = 'Something went wrong. Email ai@courtneykingsbury.com and I will send it to you.';
-      btn.disabled = false; btn.textContent = 'Email me the guide';
-    }
+    if (form.website.value) return;
+    const email = form.email.value.trim();
+    const body = 'Hi Courtney,\n\nPlease send me the AI do\'s and don\'ts guide.\n\nMy email: ' + email + '\n';
+    window.location.href = 'mailto:ai@courtneykingsbury.com?subject=' + encodeURIComponent("Guide request: AI do's and don'ts") + '&body=' + encodeURIComponent(body);
+    statusEl.textContent = 'Your email app should open with the request ready. Just hit send. Nothing opened? Email ai@courtneykingsbury.com.';
   });
 </script>
 </body>
